@@ -629,16 +629,16 @@ addEventListener('resize', onScroll);
 
 /* ---------- Originals ring ---------- */
 const CHANNELS = [
-  { id: 'crime-files', name: "The Crime Files", about: "Real cases, told from the files. Hosted by Daemon.", c: ["#ff8a7a","#d9363e"] },
+  { id: 'eureka-tales', name: "Eureka Tales", about: "Science, told through stories. Hosted by Ethan.", c: ["#c6f36b","#22a35a"] },
+  { id: 'mythic-archives', name: "Mythic Archives", about: "The world's myths, told in full. Hosted by Akira.", c: ["#ffe27a","#d99a0b"] },
   { id: 'unknown-hour', name: "The Unknown Hour", about: "True, documented and still unexplained. Hosted by Iris.", c: ["#b9f3ff","#4f7f99"] },
   { id: 'hidden-history', name: "Hidden History", about: "History, told like a story. Hosted by Marcus.", c: ["#f3dcae","#b9772e"] },
   { id: 'global-thread', name: "The Global Thread", about: "Geopolitics, explained in depth. Hosted by Eva.", c: ["#5eead4","#0e8fb8"] },
   { id: 'business-decoded', name: "Business Decoded", about: "How famous companies were really built. Hosted by Adrian.", c: ["#ffb067","#e5560f"] },
-  { id: 'eureka-tales', name: "Eureka Tales", about: "Science, told through stories. Hosted by Ethan.", c: ["#c6f36b","#22a35a"] },
   { id: 'psyche-session', name: "Psyche Session", about: "Psychology to go. Hosted by Sarah.", c: ["#9fd8ff","#3b6fe6"] },
-  { id: 'root-health', name: "The Root Health", about: "Everyday health, explained simply. Hosted by Julia.", c: ["#8ff0c5","#14a38b"] },
   { id: 'spellbound', name: "Spellbound", about: "Fantasy, romance and impossible twists. Hosted by Ruby.", c: ["#ffb3c1","#e8506e"] },
-  { id: 'mythic-archives', name: "Mythic Archives", about: "The world's myths, told in full. Hosted by Akira.", c: ["#ffe27a","#d99a0b"] },
+  { id: 'root-health', name: "The Root Health", about: "Everyday health, explained simply. Hosted by Julia.", c: ["#8ff0c5","#14a38b"] },
+  { id: 'crime-files', name: "The Crime Files", about: "Real cases, told from the files. Hosted by Daemon.", c: ["#ff8a7a","#d9363e"] },
 ];
 const ring = document.getElementById('ring');
 const ringStage = document.getElementById('ring-stage');
