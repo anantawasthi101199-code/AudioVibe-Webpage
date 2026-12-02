@@ -1,0 +1,501 @@
+{
+ "fetchedAt": "2026-12-02T15:15:00.697Z",
+ "shows": {
+  "crime-files": {
+   "episodes": [],
+   "series": [],
+   "ogImage": "https://api.audiovibe.co/og/u/crimefiles/1796220197056-r2.jpg"
+  },
+  "unknown-hour": {
+   "episodes": [
+    {
+     "url": "https://api.audiovibe.co/@unknownhour/audio/e7fe3359-f6d9-4b12-a640-a1a4e5228c7d",
+     "title": "Jim Thompson Walks Into the Jungle"
+    },
+    {
+     "url": "https://api.audiovibe.co/@unknownhour/audio/0f257c0b-0ec4-4811-94ff-391e05078265",
+     "title": "Percy Fawcett and the Lost City"
+    },
+    {
+     "url": "https://api.audiovibe.co/@unknownhour/audio/8d67b278-ce8f-4062-b0e9-ab6b6eae7b57",
+     "title": "Kaspar Hauser: The Boy From Nowhere"
+    },
+    {
+     "url": "https://api.audiovibe.co/@unknownhour/audio/59c5496e-da8c-4454-86f0-0743d18e8468",
+     "title": "The Green Children of Woolpit"
+    },
+    {
+     "url": "https://api.audiovibe.co/@unknownhour/audio/28434d68-c691-428b-b7ce-d65516262bd2",
+     "title": "The Devil's Footprints"
+    }
+   ],
+   "series": [
+    {
+     "url": "https://api.audiovibe.co/@unknownhour/series/e05880c2-385a-4172-82ee-a726c5228ecf",
+     "title": "Vanished",
+     "description": "",
+     "episodes": 1
+    },
+    {
+     "url": "https://api.audiovibe.co/@unknownhour/series/2f0f12ce-a7c8-4adf-8f44-56b7d7c820dd",
+     "title": "Strange Deaths, No Killer",
+     "description": "",
+     "episodes": 1
+    }
+   ],
+   "ogImage": "https://api.audiovibe.co/og/u/unknownhour/1796029387673-r2.jpg"
+  },
+  "hidden-history": {
+   "episodes": [
+    {
+     "url": "https://api.audiovibe.co/@hiddenhistory/audio/6f7e636c-ac10-466e-b591-e4da851b0fad",
+     "title": "Saragarhi: 21 Soldiers at the Fort"
+    },
+    {
+     "url": "https://api.audiovibe.co/@hiddenhistory/audio/de18ede6-fe29-4915-af28-aae3b8ab54de",
+     "title": "The Soldier Who Fought On for 29 Years"
+    },
+    {
+     "url": "https://api.audiovibe.co/@hiddenhistory/audio/5a57de03-55ab-4985-bf98-1a722ba28ce9",
+     "title": "The Great Molasses Flood"
+    },
+    {
+     "url": "https://api.audiovibe.co/@hiddenhistory/audio/9c74e044-ee5d-45b2-8cf4-a4b8c57dbeda",
+     "title": "The Great Emu War"
+    },
+    {
+     "url": "https://api.audiovibe.co/@hiddenhistory/audio/7e6e3b9b-f816-4b5d-8e45-2f367f3e0184",
+     "title": "The War That Lasted 38 Minutes"
+    },
+    {
+     "url": "https://api.audiovibe.co/@hiddenhistory/audio/3b9ef32a-b2f4-40cc-9664-a08231467c29",
+     "title": "The Christmas Truce of 1914"
+    }
+   ],
+   "series": [
+    {
+     "url": "https://api.audiovibe.co/@hiddenhistory/series/e6d7c429-c4f2-41e2-9195-8932c881b400",
+     "title": "The Last Days of Empires",
+     "description": "",
+     "episodes": 2
+    },
+    {
+     "url": "https://api.audiovibe.co/@hiddenhistory/series/8ae35993-c634-42ed-892c-cc4075658ac5",
+     "title": "Rulers Who Changed Everything",
+     "description": "",
+     "episodes": 1
+    },
+    {
+     "url": "https://api.audiovibe.co/@hiddenhistory/series/f3d85fa7-12fc-4958-b57d-de63fd55ca1a",
+     "title": "Journeys Into the Unknown",
+     "description": "",
+     "episodes": 1
+    }
+   ],
+   "ogImage": "https://api.audiovibe.co/og/u/hiddenhistory/1796216595666-r2.jpg"
+  },
+  "mythic-archives": {
+   "episodes": [
+    {
+     "url": "https://api.audiovibe.co/@mythicarchives/audio/9b98e013-860b-48d5-8577-2f667df7549d",
+     "title": "Amaterasu: The Sun Goddess in the Cave"
+    },
+    {
+     "url": "https://api.audiovibe.co/@mythicarchives/audio/f87b054d-dee1-4a9c-82d6-3148bf497193",
+     "title": "Nüwa: The Goddess Who Mended the Sky"
+    },
+    {
+     "url": "https://api.audiovibe.co/@mythicarchives/audio/6a98ada6-185f-416f-80ea-a90e6f4f2bf4",
+     "title": "Erysichthon: The King Who Ate Himself"
+    },
+    {
+     "url": "https://api.audiovibe.co/@mythicarchives/audio/494f2256-52a8-4e9e-a7fb-4ec2a61cd29b",
+     "title": "Isis and the Secret Name of Ra"
+    },
+    {
+     "url": "https://api.audiovibe.co/@mythicarchives/audio/4fd0b7ca-fbbe-4a6d-9451-6b11ec57181f",
+     "title": "Gilgamesh and the Plant of Youth"
+    },
+    {
+     "url": "https://api.audiovibe.co/@mythicarchives/audio/e845e541-d274-445c-8ac7-f9bc8d751efa",
+     "title": "Anansi: The Spider Who Bought the Stories"
+    },
+    {
+     "url": "https://api.audiovibe.co/@mythicarchives/audio/cd813c1f-6bce-4fc3-9af8-82169e757183",
+     "title": "The Fifth Sun: The God Who Leapt Into Fire"
+    },
+    {
+     "url": "https://api.audiovibe.co/@mythicarchives/audio/22e40bb7-6e48-4157-95ee-0f07f025d5cd",
+     "title": "The Sword in the Stone"
+    }
+   ],
+   "series": [
+    {
+     "url": "https://api.audiovibe.co/@mythicarchives/series/6f439d84-1ed1-4874-9d3c-a847d1fd608d",
+     "title": "The Foundations of Hindu Mythology",
+     "description": "",
+     "episodes": 9
+    },
+    {
+     "url": "https://api.audiovibe.co/@mythicarchives/series/d3b58775-37a9-4a3b-82aa-a3701788ed9a",
+     "title": "Shiva: The Lord of Transformation",
+     "description": "",
+     "episodes": 1
+    },
+    {
+     "url": "https://api.audiovibe.co/@mythicarchives/series/d59d6a9c-6cf3-4713-9a2c-79e8571f0944",
+     "title": "Before the Gods: The Beginning of Everything",
+     "description": "",
+     "episodes": 1
+    }
+   ],
+   "ogImage": "https://api.audiovibe.co/og/u/mythicarchives/1796191350236-r2.jpg"
+  },
+  "global-thread": {
+   "episodes": [
+    {
+     "url": "https://api.audiovibe.co/@globalthread/audio/34a84ed2-880d-4447-9d71-ac6f347ef2d6",
+     "title": "The South China Sea Line"
+    },
+    {
+     "url": "https://api.audiovibe.co/@globalthread/audio/ccf87154-cf4c-4b5e-ba5b-80894936295e",
+     "title": "How the UN Security Council Veto Works"
+    },
+    {
+     "url": "https://api.audiovibe.co/@globalthread/audio/ad28312d-304c-46ba-a30c-daec62dccb49",
+     "title": "Why the Strait of Hormuz Matters"
+    },
+    {
+     "url": "https://api.audiovibe.co/@globalthread/audio/ea0c0432-2732-45a8-b34e-7300a899182d",
+     "title": "NATO's Article 5, Explained"
+    },
+    {
+     "url": "https://api.audiovibe.co/@globalthread/audio/44a3187d-cec6-46ad-9bd6-9795f5387231",
+     "title": "Why Taiwan Matters to Everyone"
+    },
+    {
+     "url": "https://api.audiovibe.co/@globalthread/audio/cea064d1-028e-44f0-90a7-b91f4145ffb8",
+     "title": "China’s New Runway: What Satellite Images Reveal"
+    },
+    {
+     "url": "https://api.audiovibe.co/@globalthread/audio/c4127a9a-5f5c-4865-a76a-4ac0f9f1bbef",
+     "title": "Today's Top World News, Rapid Fire"
+    }
+   ],
+   "series": [
+    {
+     "url": "https://api.audiovibe.co/@globalthread/series/6fb5effd-4f99-43af-8543-70f723b4c103",
+     "title": "The Sanctions Weapon",
+     "description": "",
+     "episodes": 1
+    },
+    {
+     "url": "https://api.audiovibe.co/@globalthread/series/a9947a8a-a29f-4154-85b6-17642bb379ec",
+     "title": "India and China: The Roof of the World",
+     "description": "",
+     "episodes": 1
+    },
+    {
+     "url": "https://api.audiovibe.co/@globalthread/series/44d6e94e-20ec-477a-b7e7-48c76b111fd9",
+     "title": "Israel and Palestine: The Long Road",
+     "description": "",
+     "episodes": 1
+    },
+    {
+     "url": "https://api.audiovibe.co/@globalthread/series/bb40b112-58a8-41e9-ae30-16549936bb83",
+     "title": "Russia and Ukraine: Brothers at War",
+     "description": "",
+     "episodes": 1
+    }
+   ],
+   "ogImage": "https://api.audiovibe.co/og/u/globalthread/1796025786715-r2.jpg"
+  },
+  "business-decoded": {
+   "episodes": [
+    {
+     "url": "https://api.audiovibe.co/@businessdecoded/audio/27a428b8-73d3-4f8e-8b9c-84127e92a152",
+     "title": "Levi's: Gold Rush Trousers That Became Jeans"
+    },
+    {
+     "url": "https://api.audiovibe.co/@businessdecoded/audio/57bacdb9-2699-498f-8ada-29bad470a33c",
+     "title": "H&M: The Swedish Shop for Cheap Fashion"
+    },
+    {
+     "url": "https://api.audiovibe.co/@businessdecoded/audio/a31ae3a0-3a62-4bc5-a66c-82e5f85b08e2",
+     "title": "Stripe: Two Brothers Fix Online Payments"
+    },
+    {
+     "url": "https://api.audiovibe.co/@businessdecoded/audio/49ca6d3d-608c-4868-a08e-b198fd63d229",
+     "title": "Facebook: From a Dorm Room to Billions"
+    },
+    {
+     "url": "https://api.audiovibe.co/@businessdecoded/audio/b7ed0621-4a3a-48ac-ae9b-e3f25be0da7f",
+     "title": "KFC: The Colonel Who Started Again at 65"
+    },
+    {
+     "url": "https://api.audiovibe.co/@businessdecoded/audio/95f7948c-2a1c-4af2-957c-fe5260672865",
+     "title": "Grab: The Taxi App Built for South-East Asia"
+    },
+    {
+     "url": "https://api.audiovibe.co/@businessdecoded/audio/0f604d16-f7f1-41e9-baf7-b388e61def8b",
+     "title": "IKEA: The Boycott That Built an Empire"
+    },
+    {
+     "url": "https://api.audiovibe.co/@businessdecoded/audio/191df592-f983-491e-b486-9fb2fb28c90d",
+     "title": "Zomato: From Scanned Menus to Delivery"
+    }
+   ],
+   "series": [
+    {
+     "url": "https://api.audiovibe.co/@businessdecoded/series/43c9d341-07f6-4a60-b1ad-d8543ed096b7",
+     "title": "India: From Small Shops to Global Empires",
+     "description": "",
+     "episodes": 8
+    },
+    {
+     "url": "https://api.audiovibe.co/@businessdecoded/series/ffe66c81-8eec-446e-afe2-03852bcb3527",
+     "title": "United Kingdom: From Industrial Revolution to Global Brands",
+     "description": "",
+     "episodes": 2
+    }
+   ],
+   "ogImage": "https://api.audiovibe.co/og/u/businessdecoded/1796191262782-r2.jpg"
+  },
+  "eureka-tales": {
+   "episodes": [
+    {
+     "url": "https://api.audiovibe.co/@eurekatales/audio/22b1baa3-b4a7-4da0-8271-ef2b6d27f8ce",
+     "title": "Archimedes and the Bath"
+    },
+    {
+     "url": "https://api.audiovibe.co/@eurekatales/audio/d0efb16d-db44-4d39-b3d5-72cdb67a5b3c",
+     "title": "The Day Surgery Stopped Hurting"
+    },
+    {
+     "url": "https://api.audiovibe.co/@eurekatales/audio/b3958907-ecef-41c9-9c3e-ab1c82b813e1",
+     "title": "Gagarin's 108 Minutes"
+    },
+    {
+     "url": "https://api.audiovibe.co/@eurekatales/audio/1fb0f215-c777-4418-8375-2e3786d931b3",
+     "title": "Jane Goodall and the Termite Fishing Chimp"
+    },
+    {
+     "url": "https://api.audiovibe.co/@eurekatales/audio/5b64d8f3-dded-4920-b805-8b57d74caf4d",
+     "title": "Clair Patterson and the Age of the Earth"
+    },
+    {
+     "url": "https://api.audiovibe.co/@eurekatales/audio/076499e7-c14c-46a3-8472-17fd7fb898e7",
+     "title": "The Antikythera Mechanism"
+    },
+    {
+     "url": "https://api.audiovibe.co/@eurekatales/audio/7220de12-bc1f-4ce0-a41d-86171e75f936",
+     "title": "The Glowing Screen: Rontgen and X-Rays"
+    },
+    {
+     "url": "https://api.audiovibe.co/@eurekatales/audio/dd8c4871-8f5f-4277-b5af-a871a651e177",
+     "title": "The Man Who Breathed Laughing Gas"
+    }
+   ],
+   "series": [
+    {
+     "url": "https://api.audiovibe.co/@eurekatales/series/5ac5bac5-1362-419f-a28f-ea00111a14ff",
+     "title": "The Body Revealed",
+     "description": "",
+     "episodes": 6
+    },
+    {
+     "url": "https://api.audiovibe.co/@eurekatales/series/766b1fd0-fb1a-40be-914d-72f0dfb74f45",
+     "title": "The Universe Revealed",
+     "description": "",
+     "episodes": 3
+    },
+    {
+     "url": "https://api.audiovibe.co/@eurekatales/series/9ee3e221-19e1-40ac-a3b4-5236faba2c57",
+     "title": "The Story Behind the Discovery",
+     "description": "",
+     "episodes": 2
+    },
+    {
+     "url": "https://api.audiovibe.co/@eurekatales/series/5ce0ee20-b74d-49b2-9087-452237a675c5",
+     "title": "Reading the Earth",
+     "description": "",
+     "episodes": 1
+    },
+    {
+     "url": "https://api.audiovibe.co/@eurekatales/series/7bbc83e8-316b-496b-9d34-9f810724abd7",
+     "title": "Inside the Atom",
+     "description": "",
+     "episodes": 1
+    },
+    {
+     "url": "https://api.audiovibe.co/@eurekatales/series/dd973303-5e98-4a76-8575-7c79012d8621",
+     "title": "Taming Electricity",
+     "description": "",
+     "episodes": 1
+    }
+   ],
+   "ogImage": "https://api.audiovibe.co/og/u/eurekatales/1796191975440-r2.jpg"
+  },
+  "psyche-session": {
+   "episodes": [
+    {
+     "url": "https://api.audiovibe.co/@psychesession/audio/d6672d44-2518-4086-814e-1cda1a2742fb",
+     "title": "How Babies Learn to Talk"
+    },
+    {
+     "url": "https://api.audiovibe.co/@psychesession/audio/430bfd16-b261-4a48-8cf1-dc6081386b1b",
+     "title": "Why You Get Songs Stuck in Your Head"
+    },
+    {
+     "url": "https://api.audiovibe.co/@psychesession/audio/000eefe4-85ac-4099-b3ad-d65fa5517a41",
+     "title": "Why Boredom Can Feel Unbearable"
+    },
+    {
+     "url": "https://api.audiovibe.co/@psychesession/audio/c128de80-8ba8-48bb-ba94-c232fe3cec8b",
+     "title": "Why Logic Doesn't Always Change Feelings"
+    },
+    {
+     "url": "https://api.audiovibe.co/@psychesession/audio/d35f6f7e-a338-4565-b6d6-a1dc4607da84",
+     "title": "Why You Pull Back When Things Look Good"
+    },
+    {
+     "url": "https://api.audiovibe.co/@psychesession/audio/bd2cd728-8b4f-40ca-bdad-ca353fcaed3d",
+     "title": "Why You Stay Up When You Want to Sleep"
+    },
+    {
+     "url": "https://api.audiovibe.co/@psychesession/audio/9e4b3624-b389-4481-aab2-b1141e9de85d",
+     "title": "Why Rest Doesn't Feel Restful"
+    },
+    {
+     "url": "https://api.audiovibe.co/@psychesession/audio/6579a768-6dfe-46c7-b126-cb60673b23e4",
+     "title": "Why You Snap at the People You Love"
+    }
+   ],
+   "series": [
+    {
+     "url": "https://api.audiovibe.co/@psychesession/series/ffb99479-b9d6-42be-a13a-af73bb469d9d",
+     "title": "How Memory Really Works",
+     "description": "",
+     "episodes": 6
+    },
+    {
+     "url": "https://api.audiovibe.co/@psychesession/series/e0ea8b4b-8907-4620-b42b-f6bb74221aa5",
+     "title": "Understanding Emotions",
+     "description": "",
+     "episodes": 3
+    },
+    {
+     "url": "https://api.audiovibe.co/@psychesession/series/cdf9c0d6-dcd3-431b-8750-0d4cf503957b",
+     "title": "Stress and Recovery",
+     "description": "",
+     "episodes": 1
+    },
+    {
+     "url": "https://api.audiovibe.co/@psychesession/series/5bb0e61b-1f6c-410c-a4b2-e958abd2f557",
+     "title": "The Social Brain",
+     "description": "",
+     "episodes": 1
+    },
+    {
+     "url": "https://api.audiovibe.co/@psychesession/series/511aed97-36c3-402b-bfc3-870fbd85d341",
+     "title": "Habits and Motivation",
+     "description": "",
+     "episodes": 1
+    }
+   ],
+   "ogImage": "https://api.audiovibe.co/og/u/psychesession/1796191894443-r2.jpg"
+  },
+  "root-health": {
+   "episodes": [
+    {
+     "url": "https://api.audiovibe.co/@roothealth/audio/12a307ff-5759-4d33-845c-08bbf65e2d88",
+     "title": "How Do Painkillers Know Where It Hurts?"
+    },
+    {
+     "url": "https://api.audiovibe.co/@roothealth/audio/07b2ca25-8f59-4330-9aae-8e7ea38c27ec",
+     "title": "Why Do We Get a Fever?"
+    },
+    {
+     "url": "https://api.audiovibe.co/@roothealth/audio/ef70f1cd-3ec0-435f-b4ba-d62b7d9760d4",
+     "title": "What Is Concussion?"
+    },
+    {
+     "url": "https://api.audiovibe.co/@roothealth/audio/31bb018e-1b4f-484a-a11a-236dc8d70957",
+     "title": "Do Carrots Help You See in the Dark?"
+    },
+    {
+     "url": "https://api.audiovibe.co/@roothealth/audio/35bbc1b8-57b9-4c14-a504-e0de60c73225",
+     "title": "Do You Need Eight Glasses of Water a Day?"
+    },
+    {
+     "url": "https://api.audiovibe.co/@roothealth/audio/43cfcebe-afb9-42bf-bd21-10595727f60b",
+     "title": "Do You Really Need Eight Hours?"
+    },
+    {
+     "url": "https://api.audiovibe.co/@roothealth/audio/62034c8d-48e2-4b1b-a48a-d00991a57c29",
+     "title": "Why Do We Get Goosebumps?"
+    },
+    {
+     "url": "https://api.audiovibe.co/@roothealth/audio/d8abb366-d11f-46c2-90ee-834f6010717e",
+     "title": "Why Do People Get Hay Fever?"
+    }
+   ],
+   "series": [
+    {
+     "url": "https://api.audiovibe.co/@roothealth/series/31a9d9f2-da6c-4e2d-98ae-63260b45fcdb",
+     "title": "Gut Health",
+     "description": "",
+     "episodes": 7
+    },
+    {
+     "url": "https://api.audiovibe.co/@roothealth/series/8c89ee6c-1baa-441e-b662-9cad155ec9f8",
+     "title": "Cholesterol and Heart Health",
+     "description": "",
+     "episodes": 2
+    },
+    {
+     "url": "https://api.audiovibe.co/@roothealth/series/ba345217-516d-410b-a2ed-4d8b9e694f98",
+     "title": "Lets explore the Brain",
+     "description": "",
+     "episodes": 1
+    }
+   ],
+   "ogImage": "https://api.audiovibe.co/og/u/roothealth/1795946583797-r2.jpg"
+  },
+  "spellbound": {
+   "episodes": [
+    {
+     "url": "https://api.audiovibe.co/@spellbound/audio/1424f620-ebf3-472d-b3fd-911a41a79fcc",
+     "title": "The Wedding Day Loop"
+    },
+    {
+     "url": "https://api.audiovibe.co/@spellbound/audio/acfd63f6-1415-414e-a077-f1c5f05bf3a2",
+     "title": "A Call From 1995"
+    },
+    {
+     "url": "https://api.audiovibe.co/@spellbound/audio/1e8c51a3-9686-43e3-a942-a256c2c667f4",
+     "title": "Extra Cheese, No Gravity"
+    },
+    {
+     "url": "https://api.audiovibe.co/@spellbound/audio/b8550d1e-775f-4b68-88d1-4a807f7095d7",
+     "title": "The Genie Who Apologised"
+    }
+   ],
+   "series": [
+    {
+     "url": "https://api.audiovibe.co/@spellbound/series/1ff8ce41-ca73-4f34-83ba-d3fd83b73291",
+     "title": "The Alien Who Rented My Attic",
+     "description": "",
+     "episodes": 1
+    },
+    {
+     "url": "https://api.audiovibe.co/@spellbound/series/7092463f-a281-4b04-811d-0d2fa5997a50",
+     "title": "The Wolf King's Substitute Bride",
+     "description": "",
+     "episodes": 1
+    }
+   ],
+   "ogImage": "https://api.audiovibe.co/og/u/spellbound/1796191092680-r2.jpg"
+  }
+ }
+}

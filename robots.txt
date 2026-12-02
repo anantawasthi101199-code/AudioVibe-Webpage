@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://audiovibe.co/sitemap.xml
+Sitemap: https://api.audiovibe.co/sitemap.xml

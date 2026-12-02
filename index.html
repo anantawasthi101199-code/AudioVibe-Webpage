@@ -13,12 +13,16 @@
   <meta property="og:description" content="A feed you listen to. Stories, news, science and comedy for the hours you can't look at a screen." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://audiovibe.co/" />
-  <meta property="og:image" content="https://audiovibe.co/og/default.jpg" />
-  <meta property="og:image:width" content="800" />
-  <meta property="og:image:height" content="800" />
-  <meta property="og:image:alt" content="The AudioVibe logo" />
-  <meta name="twitter:card" content="summary" />
-  <meta name="twitter:image" content="https://audiovibe.co/og/default.jpg" />
+  <meta property="og:image" content="https://audiovibe.co/og/share.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="AudioVibe: your eyes are busy, your ears are free" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://audiovibe.co/og/share.jpg" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"AudioVibe","legalName":"Alpha Tech Labs Ltd","url":"https://audiovibe.co/","logo":"https://audiovibe.co/assets/av-icon.png","email":"generalinquiries@audiovibe.co","sameAs":["https://play.google.com/store/apps/details?id=co.audiovibe","https://apps.apple.com/app/id6773122040"]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"AudioVibe","url":"https://audiovibe.co/"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"AudioVibe","operatingSystem":"Android, iOS","applicationCategory":"EntertainmentApplication","description":"Short audio stories and original shows you listen to: true crime, mysteries, history, myths, science, psychology and more.","offers":{"@type":"Offer","price":"0","priceCurrency":"GBP"},"downloadUrl":["https://play.google.com/store/apps/details?id=co.audiovibe","https://apps.apple.com/app/id6773122040"],"publisher":{"@type":"Organization","name":"Alpha Tech Labs Ltd"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is AudioVibe?","acceptedAnswer":{"@type":"Answer","text":"AudioVibe is a free app for short audio stories and shows, built for the times you cannot look at a screen: driving, walking, running, cooking and falling asleep. Press play and the feed keeps going, one story after another."}},{"@type":"Question","name":"Is AudioVibe a podcast app?","acceptedAnswer":{"@type":"Answer","text":"Not quite. Podcast apps play long episodes from RSS feeds. AudioVibe is a feed of short audio stories and series made for the app, with following, likes, comments and sharing, so you discover new shows the way you would on a social feed."}},{"@type":"Question","name":"Is AudioVibe free?","acceptedAnswer":{"@type":"Answer","text":"Yes. AudioVibe is free to download on Android and iPhone, and free to listen to."}},{"@type":"Question","name":"What can I listen to?","acceptedAnswer":{"@type":"Answer","text":"True crime, unexplained mysteries, history, myths and legends, geopolitics, business stories, science, psychology, everyday health and fantasy drama, from creators and from our own AudioVibe Originals."}},{"@type":"Question","name":"What are AudioVibe Originals?","acceptedAnswer":{"@type":"Answer","text":"Ten shows made in our own studio. They are written and voiced with AI and checked by people before they are published, and every episode carries an AI label in the app."}},{"@type":"Question","name":"Can I listen offline?","acceptedAnswer":{"@type":"Answer","text":"Yes. Download episodes into folders and play them with no signal. There is also a sleep timer that stops playback on its own."}},{"@type":"Question","name":"Can I publish my own audio?","acceptedAnswer":{"@type":"Answer","text":"Yes. Creators can post short audio and series, and creators from other platforms can apply for an invite code from the creators section of this page."}}]}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800;900&display=swap" rel="stylesheet" />
@@ -249,20 +253,35 @@
     .also li::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: var(--cyan); flex-shrink: 0; transform: translateY(-2px); }
 
     /* Originals ring */
-    .originals { text-align: center; overflow: hidden; position: relative; }
-    .originals::before { content: ''; position: absolute; left: 50%; top: 55%; width: min(1100px, 120vw); aspect-ratio: 2 / 1; translate: -50% -50%; background: radial-gradient(closest-side, rgba(31,116,236,.22), transparent); pointer-events: none; }
+    @view-transition { navigation: auto; }
+    ::view-transition-group(*) { animation-duration: .55s; animation-timing-function: cubic-bezier(.2, .8, .2, 1); }
+    @property --oc1 { syntax: '<color>'; inherits: true; initial-value: #22d3ee; }
+    @property --oc2 { syntax: '<color>'; inherits: true; initial-value: #1f74ec; }
+    :root { interpolate-size: allow-keywords; }
+    .originals { text-align: center; overflow: hidden; position: relative; transition: --oc1 .9s ease, --oc2 .9s ease; }
+    .originals::before { content: ''; position: absolute; left: 50%; top: 55%; width: min(1100px, 120vw); aspect-ratio: 2 / 1; translate: -50% -50%; background: radial-gradient(closest-side, color-mix(in srgb, var(--oc2) 32%, transparent), transparent); pointer-events: none; }
     .originals h2, .originals .lede { margin-left: auto; margin-right: auto; }
     .ring-stage { --r: clamp(240px, 32vw, 420px); position: relative; height: clamp(300px, 40vw, 420px); perspective: 1600px; margin-top: 32px; cursor: grab; touch-action: pan-y; user-select: none; }
     .ring-stage:active { cursor: grabbing; }
     .ring { position: relative; width: 100%; height: 100%; transform-style: preserve-3d; transform: translateZ(calc(-1 * var(--r))); }
-    .chan { --cw: clamp(140px, 16vw, 200px); position: absolute; left: 50%; top: 50%; width: var(--cw); margin-left: calc(var(--cw) / -2); translate: 0 -50%; text-decoration: none; display: block; }
+    .chan { --cw: clamp(130px, 14vw, 180px); position: absolute; left: 50%; top: 50%; width: var(--cw); margin-left: calc(var(--cw) / -2); translate: 0 -50%; text-decoration: none; display: block; }
     .chan img { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 28px; border: 1px solid var(--line); box-shadow: 0 30px 60px -30px #000; }
     .chan .ai { position: absolute; top: 10px; right: 10px; background: rgba(5,10,20,.75); backdrop-filter: blur(6px); }
     .chan .nm { display: block; margin-top: 12px; font-weight: 800; font-size: 1rem; }
     .chan-info { min-height: 7.5em; margin-top: 8px; position: relative; }
-    .chan-info h3 { font-size: 1.6rem; font-weight: 900; letter-spacing: -0.02em; }
+    .chan-info h3 { font-size: 1.6rem; font-weight: 900; letter-spacing: -0.02em; background: linear-gradient(100deg, var(--oc1), var(--oc2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .originals .more-shows { display: inline-block; margin-top: 18px; color: var(--text); font-weight: 800; position: relative; }
+    .faq .wrap { max-width: 820px; }
+    .faq details { border-bottom: 1px solid var(--line); }
+    .faq summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; gap: 16px; align-items: center; padding: 20px 0; font-weight: 800; font-size: clamp(1.02rem, 1.6vw, 1.2rem); }
+    .faq summary::-webkit-details-marker { display: none; }
+    .faq summary::after { content: ""; flex: none; width: 10px; height: 10px; border-right: 2px solid var(--cyan); border-bottom: 2px solid var(--cyan); rotate: 45deg; translate: 0 -3px; transition: rotate .3s, translate .3s; }
+    .faq details[open] summary::after { rotate: 225deg; translate: 0 3px; }
+    .faq details p { color: var(--muted); padding: 0 0 20px; max-width: 64ch; }
+    .faq details::details-content { block-size: 0; overflow: clip; transition: block-size .35s, content-visibility .35s allow-discrete; }
+    .faq details[open]::details-content { block-size: auto; }
     .chan-info p { color: var(--muted); margin: 4px auto 0; max-width: 44ch; }
-    .chan-info a { color: var(--cyan); font-weight: 800; text-decoration: none; display: inline-block; margin-top: 8px; }
+    .chan-info a { color: var(--oc1); font-weight: 800; text-decoration: none; display: inline-block; margin-top: 8px; }
     .chan-info a:hover { text-decoration: underline; }
     .ring-hint { color: var(--muted); font-size: .85rem; position: relative; }
     @media (hover: none) { .ring-hint { display: none; } }
@@ -394,8 +413,8 @@
       .modes button { padding: 7px 14px; font-size: .85rem; }
       .step h3 { font-size: 1.5rem; }
       .step p { font-size: 1rem; }
-      .ring-stage { --r: 165px; height: 180px; margin-top: 40px; perspective: 900px; }
-      .chan { --cw: 120px; }
+      .ring-stage { --r: 200px; height: 180px; margin-top: 40px; perspective: 900px; }
+      .chan { --cw: 108px; }
       .chan .nm { display: none; }
       .chan .ai { top: 6px; right: 6px; font-size: .65rem; padding: 0 6px; }
       .chan-info { margin-top: 18px; }
@@ -413,6 +432,7 @@
 
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { animation: none !important; }
+      @view-transition { navigation: none; }
       .reveal { opacity: 1; transform: none; }
       .marquee { -webkit-mask-image: none; mask-image: none; padding: 0 var(--gutter); }
       .day-track { flex-wrap: wrap; width: auto; transform: none !important; }
@@ -436,7 +456,7 @@
       <li><a href="#day">Your day</a></li>
       <li><a href="#creators">For creators</a></li>
       <li><a href="#tour">The app</a></li>
-      <li><a href="#originals">Originals</a></li>
+      <li><a href="shows/">Shows</a></li>
       <li><a href="support.html">Support</a></li>
       <li><a class="pill small" href="#download">Get the app</a></li>
     </ul>
@@ -612,7 +632,7 @@
   <section class="originals" id="originals">
     <div class="wrap">
       <h2>AudioVibe Originals</h2>
-      <p class="lede">Seven shows made in our own studio. The hosts are AI voices, so every Original carries an AI label. Drag the ring to look around.</p>
+      <p class="lede">Ten shows made in our own studio. The hosts are AI voices, so every Original carries an AI label. Drag the ring to look around.</p>
     </div>
     <div class="ring-stage" id="ring-stage">
       <div class="ring" id="ring"></div>
@@ -620,9 +640,23 @@
     <div class="chan-info" aria-live="polite">
       <h3 id="chan-name"></h3>
       <p id="chan-about"></p>
-      <a id="chan-link" href="#" target="_blank" rel="noopener">Open the channel</a>
+      <a id="chan-link" href="shows/">About the show</a>
     </div>
     <p class="ring-hint">Use the left and right arrow keys when the ring is focused.</p>
+    <a class="more-shows" href="shows/">See all ten shows</a>
+  </section>
+
+  <section class="faq" id="faq">
+    <div class="wrap">
+      <h2>Questions, answered</h2>
+      <details><summary>What is AudioVibe?</summary><p>AudioVibe is a free app for short audio stories and shows, built for the times you cannot look at a screen: driving, walking, running, cooking and falling asleep. Press play and the feed keeps going, one story after another.</p></details>
+      <details><summary>Is AudioVibe a podcast app?</summary><p>Not quite. Podcast apps play long episodes from RSS feeds. AudioVibe is a feed of short audio stories and series made for the app, with following, likes, comments and sharing, so you discover new shows the way you would on a social feed.</p></details>
+      <details><summary>Is AudioVibe free?</summary><p>Yes. AudioVibe is free to download on Android and iPhone, and free to listen to.</p></details>
+      <details><summary>What can I listen to?</summary><p>True crime, unexplained mysteries, history, myths and legends, geopolitics, business stories, science, psychology, everyday health and fantasy drama, from creators and from our own AudioVibe Originals.</p></details>
+      <details><summary>What are AudioVibe Originals?</summary><p>Ten shows made in our own studio. They are written and voiced with AI and checked by people before they are published, and every episode carries an AI label in the app.</p></details>
+      <details><summary>Can I listen offline?</summary><p>Yes. Download episodes into folders and play them with no signal. There is also a sleep timer that stops playback on its own.</p></details>
+      <details><summary>Can I publish my own audio?</summary><p>Yes. Creators can post short audio and series, and creators from other platforms can apply for an invite code from the creators section of this page.</p></details>
+    </div>
   </section>
 
   <section class="download" id="download">
@@ -648,6 +682,7 @@
   <div class="wrap">
     <small>&copy; 2026 Alpha Tech Labs Ltd. Registered in England and Wales.</small>
     <div class="foot-links">
+      <a href="shows/">Shows</a>
       <a href="support.html">Support</a>
       <a href="privacy.html">Privacy</a>
       <a href="terms.html">Terms</a>

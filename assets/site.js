@@ -629,24 +629,27 @@ addEventListener('resize', onScroll);
 
 /* ---------- Originals ring ---------- */
 const CHANNELS = [
-  { id: 'global-thread', name: 'The Global Thread', handle: 'globalthread', about: "The day's world news, fast. Hosted by Eva." },
-  { id: 'business-decoded', name: 'Business Decoded', handle: 'businessdecoded', about: 'How famous companies were really built, and the calls that made them. Hosted by Adrian.' },
-  { id: 'eureka-tales', name: 'Eureka Tales', handle: 'eurekatales', about: 'The stories behind scientific discoveries. Hosted by Ethan.' },
-  { id: 'root-health', name: 'The Root Health', handle: 'roothealth', about: 'What the evidence says about health, food and sleep. Hosted by Julia.' },
-  { id: 'crime-files', name: 'The Crime Files', handle: 'crimefiles', about: 'True crime cases told from start to finish. Hosted by Daemon.' },
-  { id: 'mythic-archives', name: 'Mythic Archives', handle: 'mythicarchives', about: 'Myths, legends and the history underneath them. Hosted by Akira.' },
-  { id: 'psyche-session', name: 'Psyche Session', handle: 'psychesession', about: 'How the mind works, one idea at a time. Hosted by Sarah.' },
+  { id: 'crime-files', name: "The Crime Files", about: "Real cases, told from the files. Hosted by Daemon.", c: ["#ff8a7a","#d9363e"] },
+  { id: 'unknown-hour', name: "The Unknown Hour", about: "True, documented and still unexplained. Hosted by Iris.", c: ["#b9f3ff","#4f7f99"] },
+  { id: 'hidden-history', name: "Hidden History", about: "History, told like a story. Hosted by Marcus.", c: ["#f3dcae","#b9772e"] },
+  { id: 'mythic-archives', name: "Mythic Archives", about: "The world's myths, told in full. Hosted by Akira.", c: ["#ffe27a","#d99a0b"] },
+  { id: 'global-thread', name: "The Global Thread", about: "Geopolitics, explained in depth. Hosted by Eva.", c: ["#5eead4","#0e8fb8"] },
+  { id: 'business-decoded', name: "Business Decoded", about: "How famous companies were really built. Hosted by Adrian.", c: ["#ffb067","#e5560f"] },
+  { id: 'eureka-tales', name: "Eureka Tales", about: "Science, told through stories. Hosted by Ethan.", c: ["#c6f36b","#22a35a"] },
+  { id: 'psyche-session', name: "Psyche Session", about: "Psychology to go. Hosted by Sarah.", c: ["#9fd8ff","#3b6fe6"] },
+  { id: 'root-health', name: "The Root Health", about: "Everyday health, explained simply. Hosted by Julia.", c: ["#8ff0c5","#14a38b"] },
+  { id: 'spellbound', name: "Spellbound", about: "Fantasy, romance and impossible twists. Hosted by Ruby.", c: ["#ffb3c1","#e8506e"] },
 ];
 const ring = document.getElementById('ring');
 const ringStage = document.getElementById('ring-stage');
+const originals = document.getElementById('originals');
 const STEP = 360 / CHANNELS.length;
 const cards = CHANNELS.map(c => {
   const a = document.createElement('a');
   a.className = 'chan';
-  a.href = `https://api.audiovibe.co/@${c.handle}`;
-  a.target = '_blank'; a.rel = 'noopener';
+  a.href = `shows/${c.id}/`;
   a.tabIndex = -1;
-  a.innerHTML = `<img src="assets/channels/${c.id}.webp" alt="" width="320" height="320" loading="lazy" draggable="false"><span class="ai">AI</span><span class="nm">${c.name}</span>`;
+  a.innerHTML = `<img src="assets/channels/${c.id}.webp" alt="" width="320" height="320" loading="lazy" draggable="false" style="view-transition-name:art-${c.id}"><span class="ai">AI</span><span class="nm">${c.name}</span>`;
   ring.appendChild(a);
   return a;
 });
@@ -671,7 +674,7 @@ ringStage.addEventListener('pointerleave', () => { hover = false; });
 ringStage.addEventListener('keydown', e => {
   if (e.key === 'ArrowRight') { goTo(frontIndex() + 1); e.preventDefault(); }
   if (e.key === 'ArrowLeft') { goTo(frontIndex() - 1); e.preventDefault(); }
-  if (e.key === 'Enter') open(info.link.href, '_blank', 'noopener');
+  if (e.key === 'Enter') location.href = info.link.href;
 });
 cards.forEach((c, i) => c.addEventListener('click', e => {
   // A drag is not a click, and a card that is not in front comes forward first.
@@ -699,8 +702,11 @@ new IntersectionObserver(([e]) => { ringVisible = e.isIntersecting; }).observe(r
     const c = CHANNELS[f];
     info.name.textContent = c.name;
     info.about.textContent = c.about;
-    info.link.href = `https://api.audiovibe.co/@${c.handle}`;
-    info.link.textContent = `Open @${c.handle}`;
+    info.link.href = `shows/${c.id}/`;
+    info.link.textContent = `About ${c.name}`;
+    // The section takes on the front show's colours; @property makes the change glide.
+    originals.style.setProperty('--oc1', c.c[0]);
+    originals.style.setProperty('--oc2', c.c[1]);
   }
 })();
 
