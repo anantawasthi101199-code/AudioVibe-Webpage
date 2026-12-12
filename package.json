@@ -1,0 +1,16 @@
+{
+  "name": "audiovibe-webpage",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "shows": "node scripts/build-shows.mjs",
+    "serve": "python -m http.server 8080 --bind 127.0.0.1",
+    "audit": "node scripts/audit.mjs",
+    "lighthouse": "lhci autorun"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@lhci/cli": "^0.17.0",
+    "playwright": "^1.66.0"
+  }
+}
