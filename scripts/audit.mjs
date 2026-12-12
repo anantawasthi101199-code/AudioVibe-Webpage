@@ -34,6 +34,9 @@ for (const [name, [width, height]] of Object.entries(sizes)) {
     ];
     bad += issues.length;
     console.log(`${issues.length ? 'FAIL' : 'ok  '} ${name.padEnd(7)} ${path}${issues.map((i) => `\n       ${i}`).join('')}`);
+    // Scroll through once so lazy images load before the full-page screenshot.
+    await page.evaluate(async () => { for (let y = 0; y < document.body.scrollHeight; y += innerHeight / 2) { scrollTo(0, y); await new Promise((r) => setTimeout(r, 60)); } scrollTo(0, 0); });
+    await page.waitForLoadState('networkidle');
     await page.screenshot({ path: `${out}/${name}${path.replace(/[/?=.]/g, '_')}.png`, fullPage: true });
   }
   await ctx.close();

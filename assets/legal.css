@@ -1,0 +1,22 @@
+/* Support, privacy and delete-account pages: brings them onto the site's font
+   and colours, and fixes contrast, link styling and tap target size. Loaded
+   after each page's own styles, so it only overrides. */
+@font-face {
+  font-family: 'Nunito'; font-style: normal; font-display: swap; font-weight: 200 1000;
+  src: url('/assets/fonts/nunito.woff2') format('woff2');
+}
+:root {
+  --bg-darkest: #050a14; --bg-card: #0c1628;
+  --border: rgba(120, 170, 255, .16); --border-light: rgba(120, 170, 255, .3);
+  --text-secondary: #b3c3db; --text-muted: #9db0cc;
+}
+body { font-family: 'Nunito', system-ui, -apple-system, 'Segoe UI', sans-serif; font-weight: 600; }
+nav { background: rgba(5, 10, 20, .85); }
+.page-badge { color: #7fe3f5; border-color: rgba(34, 211, 238, .35); background: rgba(34, 211, 238, .08); }
+.page-meta span { color: #7fe3f5; }
+p a, li a, td a { text-decoration: underline; text-underline-offset: 3px; }
+.nav-back, .nav-logo, .footer-home, .footer-links a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 6px; }
+footer { flex-wrap: wrap; gap: 8px 16px; }
+.table-scroll:focus-visible { outline: 2px solid #22d3ee; outline-offset: 3px; border-radius: 8px; }
+:focus-visible { outline: 2px solid #22d3ee; outline-offset: 3px; }
+.response-pill { color: #7fe3f5; }

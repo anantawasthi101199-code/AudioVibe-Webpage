@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en-GB">
+<html lang="en-GB" class="no-js">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -15,29 +15,39 @@
   <meta property="og:description" content="Ten free audio shows from AudioVibe: true crime, unexplained mysteries, history, myths and legends, geopolitics, business, science, psychology, health and fantasy drama." />
   <meta property="og:url" content="https://audiovibe.co/shows/" />
   <meta property="og:image" content="https://audiovibe.co/og/share.jpg" />
+  <meta property="og:image:alt" content="AudioVibe Originals: true crime, history, myths and more" />
   <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="AudioVibe Originals: true crime, history, myths and more" />
+  <meta name="twitter:description" content="Ten free audio shows from AudioVibe: true crime, unexplained mysteries, history, myths and legends, geopolitics, business, science, psychology, health and fantasy drama." />
   <meta name="twitter:image" content="https://audiovibe.co/og/share.jpg" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="preload" href="/assets/fonts/nunito.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/base.css" />
   <link rel="stylesheet" href="/assets/shows.css" />
+  <script>document.documentElement.classList.replace('no-js', 'js');</script>
+  <script type="module" src="/assets/site.js"></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"AudioVibe Originals","url":"https://audiovibe.co/shows/","description":"Ten free audio shows from AudioVibe: true crime, unexplained mysteries, history, myths and legends, geopolitics, business, science, psychology, health and fantasy drama.","mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"url":"https://audiovibe.co/shows/eureka-tales/","name":"Eureka Tales"},{"@type":"ListItem","position":2,"url":"https://audiovibe.co/shows/mythic-archives/","name":"Mythic Archives"},{"@type":"ListItem","position":3,"url":"https://audiovibe.co/shows/unknown-hour/","name":"The Unknown Hour"},{"@type":"ListItem","position":4,"url":"https://audiovibe.co/shows/hidden-history/","name":"Hidden History"},{"@type":"ListItem","position":5,"url":"https://audiovibe.co/shows/global-thread/","name":"The Global Thread"},{"@type":"ListItem","position":6,"url":"https://audiovibe.co/shows/business-decoded/","name":"Business Decoded"},{"@type":"ListItem","position":7,"url":"https://audiovibe.co/shows/psyche-session/","name":"Psyche Session"},{"@type":"ListItem","position":8,"url":"https://audiovibe.co/shows/spellbound/","name":"Spellbound"},{"@type":"ListItem","position":9,"url":"https://audiovibe.co/shows/root-health/","name":"The Root Health"},{"@type":"ListItem","position":10,"url":"https://audiovibe.co/shows/crime-files/","name":"The Crime Files"}]}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"AudioVibe","item":"https://audiovibe.co/"},{"@type":"ListItem","position":2,"name":"Shows","item":"https://audiovibe.co/shows/"}]}</script>
 </head>
 <body>
 
 <a class="skip" href="#main">Skip to content</a>
-<nav>
+<header class="nav">
   <div class="wrap nav-in">
-    <a class="brand" href="/" aria-label="AudioVibe home"><img src="/assets/av-icon.png" alt="" width="30" height="30" /><span>Audio<span class="grad">Vibe</span></span></a>
-    <ul class="nav-links">
-      <li><a href="/shows/" aria-current="page">Shows</a></li>
-      <li><a href="/#creators">For creators</a></li>
-      <li><a href="/support.html">Support</a></li>
-      <li><a class="pill small" href="/#download">Get the app</a></li>
-    </ul>
+    <a class="brand" href="/" aria-label="AudioVibe home"><img src="/assets/av-icon.png" alt="" width="32" height="32" /><span>Audio<span class="grad">Vibe</span></span></a>
+    <nav aria-label="Main">
+      <ul class="nav-links" id="links">
+        <li><a href="/shows/" aria-current="page">Shows</a></li>
+        <li><a href="/#app">The app</a></li>
+        <li><a href="/#creators">For creators</a></li>
+        <li><a href="/support.html">Support</a></li>
+      </ul>
+    </nav>
+    <a class="btn small" href="#download">Get the app</a>
+    <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="links">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
   </div>
-</nav>
+</header>
 <main id="main">
   <header class="hub-head">
     <div class="wrap">
@@ -99,15 +109,61 @@
       </a></li>
     </ol>
   </div>
-</main>
-
-<footer>
-  <div class="wrap">
-    <small>&copy; 2026 Alpha Tech Labs Ltd. Registered in England and Wales.</small>
-    <div class="foot-links">
-      <a href="/shows/">Shows</a><a href="/support.html">Support</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="mailto:generalinquiries@audiovibe.co">Contact</a>
+  
+  <section class="section" id="download" aria-labelledby="download-title">
+    <div class="wrap">
+      <div class="cta">
+        <img class="icon" src="/assets/av-icon.png" alt="" width="72" height="72" loading="lazy" />
+        <h2 id="download-title">Every show, <span class="grad">free in the app</span></h2>
+        <p>Follow a show and new episodes come to you. Free on Android and iPhone.</p>
+        <div class="badges">
+        <a class="badge" data-store="play" href="https://play.google.com/store/apps/details?id=co.audiovibe&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dshow%26utm_campaign%3Dhub" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.5v17l15-8.5z"/><path d="M5 3.5l10 11M5 20.5l10-11"/></svg><span><small>GET IT ON</small><b>Google Play</b></span></a>
+        <a class="badge" data-store="ios" href="https://apps.apple.com/app/id6773122040" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6c1.2-2.2 3-3.4 5-3.3.2 2-.6 3.7-1.9 4.9"/><path d="M18.7 16.5c-.7 1.7-1.6 3.3-2.9 4.4-.9.8-2 .9-3 .4-1-.5-2.1-.5-3.1 0-1 .5-2.1.4-3-.4C4.4 18.7 3 15.3 3 12.4 3 9.2 5.1 7.4 7.4 7.4c1.1 0 2 .4 2.8.7.6.2 1 .2 1.6 0 .8-.3 1.8-.7 3-.7 1.7 0 3.2.8 4.1 2.1-2 1.3-2.4 4.2-.2 5.7z"/></svg><span><small>Download on the</small><b>App Store</b></span></a>
+      </div>
+      </div>
     </div>
+  </section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="/" aria-label="AudioVibe home"><img src="/assets/av-icon.png" alt="" width="32" height="32" loading="lazy" /><span>Audio<span class="grad">Vibe</span></span></a>
+        <p>A feed you listen to, for the hours you can't look at a screen.</p>
+      </div>
+      <div>
+        <h3>Listen</h3>
+        <ul>
+          <li><a href="https://play.google.com/store/apps/details?id=co.audiovibe&referrer=utm_source%3Dwebsite%26utm_medium%3Dshow%26utm_campaign%3Dfooter" data-store="play" target="_blank" rel="noopener">Android app</a></li>
+          <li><a href="https://apps.apple.com/app/id6773122040" data-store="ios" target="_blank" rel="noopener">iPhone app</a></li>
+          <li><a href="/shows/">Shows</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Help</h3>
+        <ul>
+          <li><a href="/support.html">Support</a></li>
+          <li><a href="/#creators">For creators</a></li>
+          <li><a href="mailto:generalinquiries@audiovibe.co">Contact us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Legal</h3>
+        <ul>
+          <li><a href="/privacy.html">Privacy</a></li>
+          <li><a href="/terms.html">Terms</a></li>
+          <li><a href="/delete-account.html">Delete account</a></li>
+        </ul>
+      </div>
+    </div>
+    <small>&copy; 2026 Alpha Tech Labs Ltd. Registered in England and Wales.</small>
   </div>
 </footer>
+
+<div class="getbar" id="getbar">
+  <img src="/assets/av-icon.png" alt="" width="40" height="40" loading="lazy" />
+  <div><b>AudioVibe</b><span>Free short audio stories</span></div>
+  <a class="btn small" id="getbar-link" data-store="play" href="https://play.google.com/store/apps/details?id=co.audiovibe&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dshow%26utm_campaign%3Dhub_bar" target="_blank" rel="noopener">Get the app</a>
+</div>
 </body>
 </html>

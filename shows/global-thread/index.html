@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en-GB">
+<html lang="en-GB" class="no-js">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -15,29 +15,39 @@
   <meta property="og:description" content="Geopolitics, explained in depth. Where the world's conflicts started, how each side sees them and where they stand now: Israel and Gaza, Russia and Ukraine,." />
   <meta property="og:url" content="https://audiovibe.co/shows/global-thread/" />
   <meta property="og:image" content="https://api.audiovibe.co/og/u/globalthread/1796025786715-r2.jpg" />
+  <meta property="og:image:alt" content="The Global Thread show artwork" />
   <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="The Global Thread: Geopolitics | AudioVibe Originals" />
+  <meta name="twitter:description" content="Geopolitics, explained in depth. Where the world's conflicts started, how each side sees them and where they stand now: Israel and Gaza, Russia and Ukraine,." />
   <meta name="twitter:image" content="https://api.audiovibe.co/og/u/globalthread/1796025786715-r2.jpg" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="preload" href="/assets/fonts/nunito.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/base.css" />
   <link rel="stylesheet" href="/assets/shows.css" />
+  <script>document.documentElement.classList.replace('no-js', 'js');</script>
+  <script type="module" src="/assets/site.js"></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"PodcastSeries","name":"The Global Thread","description":"Geopolitics, explained in depth. Where the world's conflicts started, how each side sees them and where they stand now: Israel and Gaza, Russia and Ukraine, India and China, the South China Sea and the sanctions war.","url":"https://audiovibe.co/shows/global-thread/","image":"https://audiovibe.co/assets/channels/global-thread.webp","genre":"Geopolitics","inLanguage":"en","author":{"@type":"Organization","name":"AudioVibe Originals","url":"https://audiovibe.co/shows/"},"publisher":{"@type":"Organization","name":"AudioVibe","url":"https://audiovibe.co","logo":"https://audiovibe.co/assets/av-icon.png"},"sameAs":["https://api.audiovibe.co/@globalthread"],"hasPart":[{"@type":"PodcastEpisode","name":"The South China Sea Line","url":"https://api.audiovibe.co/@globalthread/audio/34a84ed2-880d-4447-9d71-ac6f347ef2d6"},{"@type":"PodcastEpisode","name":"How the UN Security Council Veto Works","url":"https://api.audiovibe.co/@globalthread/audio/ccf87154-cf4c-4b5e-ba5b-80894936295e"},{"@type":"PodcastEpisode","name":"Why the Strait of Hormuz Matters","url":"https://api.audiovibe.co/@globalthread/audio/ad28312d-304c-46ba-a30c-daec62dccb49"},{"@type":"PodcastEpisode","name":"NATO's Article 5, Explained","url":"https://api.audiovibe.co/@globalthread/audio/ea0c0432-2732-45a8-b34e-7300a899182d"},{"@type":"PodcastEpisode","name":"Why Taiwan Matters to Everyone","url":"https://api.audiovibe.co/@globalthread/audio/44a3187d-cec6-46ad-9bd6-9795f5387231"},{"@type":"PodcastEpisode","name":"China’s New Runway: What Satellite Images Reveal","url":"https://api.audiovibe.co/@globalthread/audio/cea064d1-028e-44f0-90a7-b91f4145ffb8"},{"@type":"PodcastEpisode","name":"Today's Top World News, Rapid Fire","url":"https://api.audiovibe.co/@globalthread/audio/c4127a9a-5f5c-4865-a76a-4ac0f9f1bbef"}]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"AudioVibe","item":"https://audiovibe.co/"},{"@type":"ListItem","position":2,"name":"Shows","item":"https://audiovibe.co/shows/"},{"@type":"ListItem","position":3,"name":"The Global Thread","item":"https://audiovibe.co/shows/global-thread/"}]}</script>
 </head>
 <body class="show" style="--a1:#5eead4;--a2:#0e8fb8">
 
 <a class="skip" href="#main">Skip to content</a>
-<nav>
+<header class="nav">
   <div class="wrap nav-in">
-    <a class="brand" href="/" aria-label="AudioVibe home"><img src="/assets/av-icon.png" alt="" width="30" height="30" /><span>Audio<span class="grad">Vibe</span></span></a>
-    <ul class="nav-links">
-      <li><a href="/shows/">Shows</a></li>
-      <li><a href="/#creators">For creators</a></li>
-      <li><a href="/support.html">Support</a></li>
-      <li><a class="pill small" href="/#download">Get the app</a></li>
-    </ul>
+    <a class="brand" href="/" aria-label="AudioVibe home"><img src="/assets/av-icon.png" alt="" width="32" height="32" /><span>Audio<span class="grad">Vibe</span></span></a>
+    <nav aria-label="Main">
+      <ul class="nav-links" id="links">
+        <li><a href="/shows/">Shows</a></li>
+        <li><a href="/#app">The app</a></li>
+        <li><a href="/#creators">For creators</a></li>
+        <li><a href="/support.html">Support</a></li>
+      </ul>
+    </nav>
+    <a class="btn small" href="#download">Get the app</a>
+    <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="links">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
   </div>
-</nav>
+</header>
 <main id="main">
   <header class="show-hero">
     <div class="wrap">
@@ -51,8 +61,10 @@
           <ul class="facts">
             <li>Geopolitics</li><li>Hosted by Eva</li><li>11 episodes to play</li><li>Free to listen</li>
           </ul>
-          <div class="actions"><a class="pill" href="https://play.google.com/store/apps/details?id=co.audiovibe&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dshow%26utm_campaign%3Dglobal-thread" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M5 3.5v17l15-8.5z"/></svg> Listen on Google Play</a>
-      <a class="pill ghost" href="https://apps.apple.com/app/id6773122040" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6c1.2-2.2 3-3.4 5-3.3.2 2-.6 3.7-1.9 4.9"/><path d="M18.7 16.5c-.7 1.7-1.6 3.3-2.9 4.4-.9.8-2 .9-3 .4-1-.5-2.1-.5-3.1 0-1 .5-2.1.4-3-.4C4.4 18.7 3 15.3 3 12.4 3 9.2 5.1 7.4 7.4 7.4c1.1 0 2 .4 2.8.7.6.2 1 .2 1.6 0 .8-.3 1.8-.7 3-.7 1.7 0 3.2.8 4.1 2.1-2 1.3-2.4 4.2-.2 5.7z"/></svg> Listen on the App Store</a></div>
+          <div class="actions"><div class="badges">
+        <a class="badge" data-store="play" href="https://play.google.com/store/apps/details?id=co.audiovibe&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dshow%26utm_campaign%3Dglobal-thread" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.5v17l15-8.5z"/><path d="M5 3.5l10 11M5 20.5l10-11"/></svg><span><small>GET IT ON</small><b>Google Play</b></span></a>
+        <a class="badge" data-store="ios" href="https://apps.apple.com/app/id6773122040" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6c1.2-2.2 3-3.4 5-3.3.2 2-.6 3.7-1.9 4.9"/><path d="M18.7 16.5c-.7 1.7-1.6 3.3-2.9 4.4-.9.8-2 .9-3 .4-1-.5-2.1-.5-3.1 0-1 .5-2.1.4-3-.4C4.4 18.7 3 15.3 3 12.4 3 9.2 5.1 7.4 7.4 7.4c1.1 0 2 .4 2.8.7.6.2 1 .2 1.6 0 .8-.3 1.8-.7 3-.7 1.7 0 3.2.8 4.1 2.1-2 1.3-2.4 4.2-.2 5.7z"/></svg><span><small>Download on the</small><b>App Store</b></span></a>
+      </div></div>
         </div>
       </div>
       <div class="voiceprint" aria-hidden="true"><i style="--h:13;--i:0"></i><i style="--h:16;--i:1"></i><i style="--h:16;--i:2"></i><i style="--h:27;--i:3"></i><i style="--h:28;--i:4"></i><i style="--h:34;--i:5"></i><i style="--h:35;--i:6"></i><i style="--h:28;--i:7"></i><i style="--h:33;--i:8"></i><i style="--h:51;--i:9"></i><i style="--h:48;--i:10"></i><i style="--h:48;--i:11"></i><i style="--h:47;--i:12"></i><i style="--h:49;--i:13"></i><i style="--h:39;--i:14"></i><i style="--h:59;--i:15"></i><i style="--h:44;--i:16"></i><i style="--h:54;--i:17"></i><i style="--h:43;--i:18"></i><i style="--h:44;--i:19"></i><i style="--h:69;--i:20"></i><i style="--h:46;--i:21"></i><i style="--h:80;--i:22"></i><i style="--h:54;--i:23"></i><i style="--h:86;--i:24"></i><i style="--h:86;--i:25"></i><i style="--h:59;--i:26"></i><i style="--h:49;--i:27"></i><i style="--h:61;--i:28"></i><i style="--h:51;--i:29"></i><i style="--h:65;--i:30"></i><i style="--h:65;--i:31"></i><i style="--h:69;--i:32"></i><i style="--h:91;--i:33"></i><i style="--h:96;--i:34"></i><i style="--h:79;--i:35"></i><i style="--h:64;--i:36"></i><i style="--h:53;--i:37"></i><i style="--h:57;--i:38"></i><i style="--h:82;--i:39"></i><i style="--h:58;--i:40"></i><i style="--h:50;--i:41"></i><i style="--h:67;--i:42"></i><i style="--h:43;--i:43"></i><i style="--h:80;--i:44"></i><i style="--h:43;--i:45"></i><i style="--h:42;--i:46"></i><i style="--h:50;--i:47"></i><i style="--h:65;--i:48"></i><i style="--h:63;--i:49"></i><i style="--h:50;--i:50"></i><i style="--h:35;--i:51"></i><i style="--h:31;--i:52"></i><i style="--h:38;--i:53"></i><i style="--h:39;--i:54"></i><i style="--h:41;--i:55"></i><i style="--h:31;--i:56"></i><i style="--h:29;--i:57"></i><i style="--h:24;--i:58"></i><i style="--h:24;--i:59"></i><i style="--h:18;--i:60"></i><i style="--h:16;--i:61"></i><i style="--h:16;--i:62"></i><i style="--h:14;--i:63"></i></div>
@@ -110,15 +122,61 @@
       </ul>
     </div>
   </section>
-</main>
-
-<footer>
-  <div class="wrap">
-    <small>&copy; 2026 Alpha Tech Labs Ltd. Registered in England and Wales.</small>
-    <div class="foot-links">
-      <a href="/shows/">Shows</a><a href="/support.html">Support</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="mailto:generalinquiries@audiovibe.co">Contact</a>
+  
+  <section class="section" id="download" aria-labelledby="download-title">
+    <div class="wrap">
+      <div class="cta">
+        <img class="icon" src="/assets/av-icon.png" alt="" width="72" height="72" loading="lazy" />
+        <h2 id="download-title">Hear The Global Thread <span class="tint">free</span></h2>
+        <p>Follow The Global Thread in AudioVibe and new episodes come to you. Free on Android and iPhone.</p>
+        <div class="badges">
+        <a class="badge" data-store="play" href="https://play.google.com/store/apps/details?id=co.audiovibe&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dshow%26utm_campaign%3Dglobal-thread_end" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.5v17l15-8.5z"/><path d="M5 3.5l10 11M5 20.5l10-11"/></svg><span><small>GET IT ON</small><b>Google Play</b></span></a>
+        <a class="badge" data-store="ios" href="https://apps.apple.com/app/id6773122040" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6c1.2-2.2 3-3.4 5-3.3.2 2-.6 3.7-1.9 4.9"/><path d="M18.7 16.5c-.7 1.7-1.6 3.3-2.9 4.4-.9.8-2 .9-3 .4-1-.5-2.1-.5-3.1 0-1 .5-2.1.4-3-.4C4.4 18.7 3 15.3 3 12.4 3 9.2 5.1 7.4 7.4 7.4c1.1 0 2 .4 2.8.7.6.2 1 .2 1.6 0 .8-.3 1.8-.7 3-.7 1.7 0 3.2.8 4.1 2.1-2 1.3-2.4 4.2-.2 5.7z"/></svg><span><small>Download on the</small><b>App Store</b></span></a>
+      </div>
+      </div>
     </div>
+  </section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="/" aria-label="AudioVibe home"><img src="/assets/av-icon.png" alt="" width="32" height="32" loading="lazy" /><span>Audio<span class="grad">Vibe</span></span></a>
+        <p>A feed you listen to, for the hours you can't look at a screen.</p>
+      </div>
+      <div>
+        <h3>Listen</h3>
+        <ul>
+          <li><a href="https://play.google.com/store/apps/details?id=co.audiovibe&referrer=utm_source%3Dwebsite%26utm_medium%3Dshow%26utm_campaign%3Dfooter" data-store="play" target="_blank" rel="noopener">Android app</a></li>
+          <li><a href="https://apps.apple.com/app/id6773122040" data-store="ios" target="_blank" rel="noopener">iPhone app</a></li>
+          <li><a href="/shows/">Shows</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Help</h3>
+        <ul>
+          <li><a href="/support.html">Support</a></li>
+          <li><a href="/#creators">For creators</a></li>
+          <li><a href="mailto:generalinquiries@audiovibe.co">Contact us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Legal</h3>
+        <ul>
+          <li><a href="/privacy.html">Privacy</a></li>
+          <li><a href="/terms.html">Terms</a></li>
+          <li><a href="/delete-account.html">Delete account</a></li>
+        </ul>
+      </div>
+    </div>
+    <small>&copy; 2026 Alpha Tech Labs Ltd. Registered in England and Wales.</small>
   </div>
 </footer>
+
+<div class="getbar" id="getbar">
+  <img src="/assets/av-icon.png" alt="" width="40" height="40" loading="lazy" />
+  <div><b>AudioVibe</b><span>Free short audio stories</span></div>
+  <a class="btn small" id="getbar-link" data-store="play" href="https://play.google.com/store/apps/details?id=co.audiovibe&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dshow%26utm_campaign%3Dglobal-thread_bar" target="_blank" rel="noopener">Get the app</a>
+</div>
 </body>
 </html>

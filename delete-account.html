@@ -164,6 +164,10 @@
     .footer-home { font-size: 0.85rem; color: var(--text-muted); text-decoration: none; transition: color 0.2s; }
     .footer-home:hover { color: var(--blue); }
   </style>
+  <link rel="icon" href="/assets/av-icon.png" type="image/png" />
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+  <link rel="preload" href="/assets/fonts/nunito.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/legal.css" />
 </head>
 <body>
 
@@ -186,7 +190,7 @@
   </a>
 </nav>
 
-<div class="page-wrapper">
+<div class="page-wrapper" role="main">
   <div class="page-header">
     <div class="page-badge">Account</div>
     <h1><span class="gradient-text">Delete your account</span></h1>
@@ -240,7 +244,7 @@
       <div class="h2-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--blue)" stroke-width="2"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg></div>
       What gets deleted
     </h2>
-    <div class="table-scroll">
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Table, scrolls sideways">
       <table>
         <thead>
           <tr><th>Data</th><th>What happens</th></tr>
@@ -267,7 +271,7 @@
       What is kept, and why
     </h2>
     <p>A small amount of data survives deletion. We keep only what we have to, and only for as long as we have to.</p>
-    <div class="table-scroll">
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Table, scrolls sideways">
       <table>
         <thead>
           <tr><th>Data</th><th>Why</th><th>How long</th></tr>

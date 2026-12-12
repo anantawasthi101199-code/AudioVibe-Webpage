@@ -1,5 +1,6 @@
 // Builds /shows/, /shows/<id>/ and sitemap.xml from data/shows.json plus the
-// public episode and series lists on api.audiovibe.co.
+// public episode and series lists on api.audiovibe.co. It also fills the show
+// grid and the footer of index.html between their marker comments.
 //
 //   node scripts/build-shows.mjs            fetch live data, then build
 //   node scripts/build-shows.mjs --offline  build from the last fetch (data/live.json)
@@ -64,8 +65,8 @@ const ICON = {
   tri: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l12-7.5z"/></svg>',
 };
 
-const head = ({ title, description, url, image, extra = '' }) => `<!DOCTYPE html>
-<html lang="en-GB">
+const head = ({ title, description, url, image, alt, extra = '' }) => `<!DOCTYPE html>
+<html lang="en-GB" class="no-js">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -81,38 +82,83 @@ const head = ({ title, description, url, image, extra = '' }) => `<!DOCTYPE html
   <meta property="og:description" content="${esc(description)}" />
   <meta property="og:url" content="${url}" />
   <meta property="og:image" content="${esc(image)}" />
+  <meta property="og:image:alt" content="${esc(alt || title)}" />
   <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="${esc(title)}" />
+  <meta name="twitter:description" content="${esc(description)}" />
   <meta name="twitter:image" content="${esc(image)}" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="preload" href="/assets/fonts/nunito.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/base.css" />
   <link rel="stylesheet" href="/assets/shows.css" />
+  <script>document.documentElement.classList.replace('no-js', 'js');</script>
+  <script type="module" src="/assets/site.js"></script>
   ${extra}
 </head>`;
 
 const nav = (current) => `
 <a class="skip" href="#main">Skip to content</a>
-<nav>
+<header class="nav">
   <div class="wrap nav-in">
-    <a class="brand" href="/" aria-label="AudioVibe home"><img src="/assets/av-icon.png" alt="" width="30" height="30" /><span>Audio<span class="grad">Vibe</span></span></a>
-    <ul class="nav-links">
-      <li><a href="/shows/"${current === 'hub' ? ' aria-current="page"' : ''}>Shows</a></li>
-      <li><a href="/#creators">For creators</a></li>
-      <li><a href="/support.html">Support</a></li>
-      <li><a class="pill small" href="/#download">Get the app</a></li>
-    </ul>
+    <a class="brand" href="/" aria-label="AudioVibe home"><img src="/assets/av-icon.png" alt="" width="32" height="32" /><span>Audio<span class="grad">Vibe</span></span></a>
+    <nav aria-label="Main">
+      <ul class="nav-links" id="links">
+        <li><a href="/shows/"${current === 'hub' ? ' aria-current="page"' : ''}>Shows</a></li>
+        <li><a href="/#app">The app</a></li>
+        <li><a href="/#creators">For creators</a></li>
+        <li><a href="/support.html">Support</a></li>
+      </ul>
+    </nav>
+    <a class="btn small" href="#download">Get the app</a>
+    <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="links">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
   </div>
-</nav>`;
+</header>`;
 
-const footer = `
-<footer>
+// The site footer, shared with index.html.
+const footer = `<footer class="foot">
   <div class="wrap">
-    <small>&copy; ${new Date().getFullYear()} Alpha Tech Labs Ltd. Registered in England and Wales.</small>
-    <div class="foot-links">
-      <a href="/shows/">Shows</a><a href="/support.html">Support</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="mailto:generalinquiries@audiovibe.co">Contact</a>
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="/" aria-label="AudioVibe home"><img src="/assets/av-icon.png" alt="" width="32" height="32" loading="lazy" /><span>Audio<span class="grad">Vibe</span></span></a>
+        <p>A feed you listen to, for the hours you can't look at a screen.</p>
+      </div>
+      <div>
+        <h3>Listen</h3>
+        <ul>
+          <li><a href="${PLAY}footer" data-store="play" target="_blank" rel="noopener">Android app</a></li>
+          <li><a href="${IOS}" data-store="ios" target="_blank" rel="noopener">iPhone app</a></li>
+          <li><a href="/shows/">Shows</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Help</h3>
+        <ul>
+          <li><a href="/support.html">Support</a></li>
+          <li><a href="/#creators">For creators</a></li>
+          <li><a href="mailto:generalinquiries@audiovibe.co">Contact us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Legal</h3>
+        <ul>
+          <li><a href="/privacy.html">Privacy</a></li>
+          <li><a href="/terms.html">Terms</a></li>
+          <li><a href="/delete-account.html">Delete account</a></li>
+        </ul>
+      </div>
     </div>
+    <small>&copy; ${new Date().getFullYear()} Alpha Tech Labs Ltd. Registered in England and Wales.</small>
   </div>
 </footer>`;
+
+// Install button that follows phone readers; site.js points it at the right store.
+const getbar = (campaign) => `
+<div class="getbar" id="getbar">
+  <img src="/assets/av-icon.png" alt="" width="40" height="40" loading="lazy" />
+  <div><b>AudioVibe</b><span>Free short audio stories</span></div>
+  <a class="btn small" id="getbar-link" data-store="play" href="${esc(PLAY + campaign)}" target="_blank" rel="noopener">Get the app</a>
+</div>`;
 
 const colors = (s) => `--c1:${s.colors[0]};--c2:${s.colors[1]}`;
 const art = (s) => `/assets/channels/${s.id}.webp`;
@@ -129,10 +175,27 @@ function voiceprint(seed, n = 64) {
   }).join('');
 }
 
+const BADGE_PLAY = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.5v17l15-8.5z"/><path d="M5 3.5l10 11M5 20.5l10-11"/></svg>';
+const BADGE_APPLE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6c1.2-2.2 3-3.4 5-3.3.2 2-.6 3.7-1.9 4.9"/><path d="M18.7 16.5c-.7 1.7-1.6 3.3-2.9 4.4-.9.8-2 .9-3 .4-1-.5-2.1-.5-3.1 0-1 .5-2.1.4-3-.4C4.4 18.7 3 15.3 3 12.4 3 9.2 5.1 7.4 7.4 7.4c1.1 0 2 .4 2.8.7.6.2 1 .2 1.6 0 .8-.3 1.8-.7 3-.7 1.7 0 3.2.8 4.1 2.1-2 1.3-2.4 4.2-.2 5.7z"/></svg>';
 function storeButtons(campaign) {
-  return `<a class="pill" href="${esc(PLAY + campaign)}" target="_blank" rel="noopener">${ICON.play} Listen on Google Play</a>
-      <a class="pill ghost" href="${IOS}" target="_blank" rel="noopener">${ICON.apple} Listen on the App Store</a>`;
+  return `<div class="badges">
+        <a class="badge" data-store="play" href="${esc(PLAY + campaign)}" target="_blank" rel="noopener">${BADGE_PLAY}<span><small>GET IT ON</small><b>Google Play</b></span></a>
+        <a class="badge" data-store="ios" href="${IOS}" target="_blank" rel="noopener">${BADGE_APPLE}<span><small>Download on the</small><b>App Store</b></span></a>
+      </div>`;
 }
+
+// Closing install section for the show pages and the hub.
+const cta = (heading, text, campaign) => `
+  <section class="section" id="download" aria-labelledby="download-title">
+    <div class="wrap">
+      <div class="cta">
+        <img class="icon" src="/assets/av-icon.png" alt="" width="72" height="72" loading="lazy" />
+        <h2 id="download-title">${heading}</h2>
+        <p>${text}</p>
+        ${storeButtons(campaign)}
+      </div>
+    </div>
+  </section>`;
 
 function showPage(s) {
   const l = live[s.id] || { episodes: [], series: [], ogImage: '' };
@@ -184,7 +247,7 @@ function showPage(s) {
     }),
   ].join('\n  ');
 
-  return `${head({ title, description, url, image, extra: data })}
+  return `${head({ title, description, url, image, alt: `${s.name} show artwork`, extra: data })}
 <body class="show" style="--a1:${s.colors[0]};--a2:${s.colors[1]}">
 ${nav('show')}
 <main id="main">
@@ -229,8 +292,10 @@ ${nav('show')}
       </ul>
     </div>
   </section>
+  ${cta(`Hear ${esc(s.name)} <span class="tint">free</span>`, `Follow ${esc(s.name)} in AudioVibe and new episodes come to you. Free on Android and iPhone.`, s.id + '_end')}
 </main>
 ${footer}
+${getbar(s.id + '_bar')}
 </body>
 </html>
 `;
@@ -269,8 +334,10 @@ ${nav('hub')}
       </a></li>`).join('')}
     </ol>
   </div>
+  ${cta('Every show, <span class="grad">free in the app</span>', 'Follow a show and new episodes come to you. Free on Android and iPhone.', 'hub')}
 </main>
 ${footer}
+${getbar('hub_bar')}
 </body>
 </html>
 `;
@@ -282,10 +349,22 @@ function write(rel, html) {
   fs.writeFileSync(file, html);
 }
 write('shows/index.html', hubPage());
+
+// The home page's show grid and footer come from here too, so they never drift.
+const homeShows = `<!-- shows:start (filled in by scripts/build-shows.mjs from data/shows.json) -->
+      <ul class="rail shows" role="list">${shows.map((s) => `
+        <li><a class="show-card" style="${colors(s)}" href="/shows/${s.id}/"><img src="${art(s)}" alt="" width="320" height="320" loading="lazy" style="view-transition-name:art-${s.id}" /><span class="ai" title="Written and voiced with AI">AI</span><b>${esc(s.name)}</b><span>${esc(s.genre)}</span></a></li>`).join('')}
+      </ul>
+      <!-- shows:end -->`;
+const indexFile = path.join(ROOT, 'index.html');
+const index = fs.readFileSync(indexFile, 'utf8')
+  .replace(/<!-- shows:start[\s\S]*?<!-- shows:end -->/, homeShows)
+  .replace(/<!-- footer:start[\s\S]*?<!-- footer:end -->/, `<!-- footer:start (filled in by scripts/build-shows.mjs) -->\n${footer}\n<!-- footer:end -->`);
+fs.writeFileSync(indexFile, index);
 for (const s of shows) write(`shows/${s.id}/index.html`, showPage(s));
 
 const today = new Date().toISOString().slice(0, 10);
-const urls = ['/', '/shows/', ...shows.map((s) => `/shows/${s.id}/`), '/support.html', '/privacy.html'];
+const urls = ['/', '/shows/', ...shows.map((s) => `/shows/${s.id}/`), '/support.html', '/privacy.html', '/delete-account.html'];
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map((u) => `<url><loc>${SITE}${u}</loc><lastmod>${today}</lastmod></url>`).join('\n')}

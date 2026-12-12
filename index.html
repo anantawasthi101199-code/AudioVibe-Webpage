@@ -1,16 +1,17 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB" class="no-js">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AudioVibe | For the hours you can't look at a screen</title>
-  <meta name="description" content="AudioVibe is a feed you listen to. Stories, news, science, comedy and calm, for driving, walking, running, cooking and falling asleep." />
+  <title>AudioVibe | Short audio stories for when your eyes are busy</title>
+  <meta name="description" content="AudioVibe is a free app with a feed you listen to: short stories, science, history, mysteries and the news, for driving, walking, cooking and falling asleep. Android and iPhone." />
   <link rel="canonical" href="https://audiovibe.co/" />
-  <link rel="icon" href="assets/av-icon.png" type="image/png" />
-  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="icon" href="/assets/av-icon.png" type="image/png" />
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
   <meta name="theme-color" content="#050a14" />
+  <meta property="og:site_name" content="AudioVibe" />
   <meta property="og:title" content="AudioVibe | Your eyes are busy. Your ears are free." />
-  <meta property="og:description" content="A feed you listen to. Stories, news, science and comedy for the hours you can't look at a screen." />
+  <meta property="og:description" content="A feed you listen to. Short stories, science, history and the news for the hours you can't look at a screen. Free on Android and iPhone." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://audiovibe.co/" />
   <meta property="og:image" content="https://audiovibe.co/og/share.jpg" />
@@ -18,698 +19,454 @@
   <meta property="og:image:height" content="630" />
   <meta property="og:image:alt" content="AudioVibe: your eyes are busy, your ears are free" />
   <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="AudioVibe | Your eyes are busy. Your ears are free." />
+  <meta name="twitter:description" content="A feed you listen to. Short stories, science, history and the news for the hours you can't look at a screen." />
   <meta name="twitter:image" content="https://audiovibe.co/og/share.jpg" />
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"AudioVibe","legalName":"Alpha Tech Labs Ltd","url":"https://audiovibe.co/","logo":"https://audiovibe.co/assets/av-icon.png","email":"generalinquiries@audiovibe.co","sameAs":["https://play.google.com/store/apps/details?id=co.audiovibe","https://apps.apple.com/app/id6773122040"]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"AudioVibe","url":"https://audiovibe.co/"}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"AudioVibe","operatingSystem":"Android, iOS","applicationCategory":"EntertainmentApplication","description":"Short audio stories and original shows you listen to: true crime, mysteries, history, myths, science, psychology and more.","offers":{"@type":"Offer","price":"0","priceCurrency":"GBP"},"downloadUrl":["https://play.google.com/store/apps/details?id=co.audiovibe","https://apps.apple.com/app/id6773122040"],"publisher":{"@type":"Organization","name":"Alpha Tech Labs Ltd"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"AudioVibe","operatingSystem":"Android, iOS","applicationCategory":"EntertainmentApplication","description":"Short audio stories and original shows you listen to: true crime, mysteries, history, myths, science, psychology and more.","image":"https://audiovibe.co/assets/av-icon.png","screenshot":["https://audiovibe.co/assets/shots/for-you.webp","https://audiovibe.co/assets/shots/now-playing.webp","https://audiovibe.co/assets/shots/series-detail.webp"],"offers":{"@type":"Offer","price":"0","priceCurrency":"GBP"},"downloadUrl":["https://play.google.com/store/apps/details?id=co.audiovibe","https://apps.apple.com/app/id6773122040"],"publisher":{"@type":"Organization","name":"Alpha Tech Labs Ltd"}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is AudioVibe?","acceptedAnswer":{"@type":"Answer","text":"AudioVibe is a free app for short audio stories and shows, built for the times you cannot look at a screen: driving, walking, running, cooking and falling asleep. Press play and the feed keeps going, one story after another."}},{"@type":"Question","name":"Is AudioVibe a podcast app?","acceptedAnswer":{"@type":"Answer","text":"Not quite. Podcast apps play long episodes from RSS feeds. AudioVibe is a feed of short audio stories and series made for the app, with following, likes, comments and sharing, so you discover new shows the way you would on a social feed."}},{"@type":"Question","name":"Is AudioVibe free?","acceptedAnswer":{"@type":"Answer","text":"Yes. AudioVibe is free to download on Android and iPhone, and free to listen to."}},{"@type":"Question","name":"What can I listen to?","acceptedAnswer":{"@type":"Answer","text":"True crime, unexplained mysteries, history, myths and legends, geopolitics, business stories, science, psychology, everyday health and fantasy drama, from creators and from our own AudioVibe Originals."}},{"@type":"Question","name":"What are AudioVibe Originals?","acceptedAnswer":{"@type":"Answer","text":"Ten shows made in our own studio. They are written and voiced with AI and checked by people before they are published, and every episode carries an AI label in the app."}},{"@type":"Question","name":"Can I listen offline?","acceptedAnswer":{"@type":"Answer","text":"Yes. Download episodes into folders and play them with no signal. There is also a sleep timer that stops playback on its own."}},{"@type":"Question","name":"Can I publish my own audio?","acceptedAnswer":{"@type":"Answer","text":"Yes. Creators can post short audio and series, and creators from other platforms can apply for an invite code from the creators section of this page."}}]}</script>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="preload" href="/assets/fonts/nunito.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/base.css" />
+  <script>document.documentElement.classList.replace('no-js', 'js');</script>
   <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    :root {
-      --night: #050a14;
-      --deep: #0b1424;
-      --line: rgba(120, 170, 255, 0.14);
-      --cyan: #22d3ee;
-      --azure: #2b8fff;
-      --blue: #1f74ec;
-      --text: #eef4ff;
-      --muted: #8ea3c2;
-      --grad: linear-gradient(100deg, var(--cyan), var(--blue));
-      --gutter: clamp(16px, 5vw, 64px);
-      --max: 1240px;
-      /* left edge of the content column, used where a track runs past it */
-      --edge: max(var(--gutter), calc((100vw - var(--max)) / 2 + var(--gutter)));
-    }
-    html.lenis, html.lenis body { height: auto; }
-    .lenis.lenis-smooth { scroll-behavior: auto !important; }
-    body {
-      background: var(--night); color: var(--text);
-      font-family: 'Nunito', system-ui, sans-serif; font-weight: 600;
-      line-height: 1.6; overflow-x: hidden;
-      -webkit-font-smoothing: antialiased;
-    }
-    img { display: block; max-width: 100%; }
-    a { color: inherit; }
-    button { font: inherit; color: inherit; }
-    :focus-visible { outline: 2px solid var(--cyan); outline-offset: 3px; border-radius: 6px; }
-    .grad { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
-    .wrap { max-width: var(--max); margin: 0 auto; padding: 0 var(--gutter); }
-    .ai { display: inline-block; padding: 1px 8px; font-size: .72rem; font-weight: 800; line-height: 1.5; border-radius: 7px; border: 1px solid rgba(255,255,255,.4); color: #fff; vertical-align: middle; }
-    .icon-tile { border-radius: 22%; box-shadow: 0 0 0 1px rgba(120,170,255,.18); }
+    /* Hero */
+    .hero { position: relative; overflow: clip; padding: clamp(40px, 7vw, 96px) 0 clamp(56px, 8vw, 104px); isolation: isolate; }
+    .hero::before { content: ''; position: absolute; z-index: -1; inset: -20% -10% auto auto; width: min(1100px, 130vw); aspect-ratio: 1; border-radius: 50%;
+      background: radial-gradient(closest-side, rgba(31,116,236,.38), rgba(34,211,238,.10) 55%, transparent); }
+    .hero::after { content: ''; position: absolute; z-index: -1; inset: 0; pointer-events: none;
+      background-image: radial-gradient(rgba(120,170,255,.12) 1px, transparent 1.3px); background-size: 28px 28px;
+      -webkit-mask-image: linear-gradient(180deg, #000, transparent 85%); mask-image: linear-gradient(180deg, #000, transparent 85%); }
+    .hero-grid { display: grid; grid-template-columns: 1.25fr .75fr; gap: clamp(32px, 5vw, 72px); align-items: center; }
+    .hero h1 { font-size: clamp(2.6rem, 5.4vw, 4.8rem); font-weight: 900; line-height: .98; letter-spacing: -.045em; margin-top: 16px; }
+    .hero h1 span { display: block; text-wrap: balance; }
+    .hero .lede { font-size: clamp(1.08rem, 1.6vw, 1.3rem); margin-top: 22px; max-width: 34ch; color: #b3c3db; }
+    .hero .badges { margin-top: 32px; }
+    .reveal { animation: rise .9s cubic-bezier(.2,.7,.2,1) both; }
+    .reveal.d1 { animation-delay: .12s; } .reveal.d2 { animation-delay: .24s; } .reveal.d3 { animation-delay: .36s; }
+    @keyframes rise { from { opacity: 0; transform: translateY(18px); } }
 
-    /* Nav */
-    nav { position: fixed; top: 0; left: 0; right: 0; z-index: 50; transition: background .3s; }
-    nav.scrolled { background: rgba(5,10,20,.72); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); }
-    .nav-in { display: flex; align-items: center; justify-content: space-between; height: 72px; }
-    .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 900; font-size: 1.25rem; letter-spacing: -0.01em; }
-    .brand img { width: 34px; height: 34px; }
-    .nav-links { display: flex; gap: 28px; list-style: none; align-items: center; }
-    .nav-links a { text-decoration: none; color: var(--muted); font-size: .95rem; transition: color .2s; }
-    .nav-links a:hover, .nav-links a.pill { color: #fff; }
-    .pill {
-      display: inline-flex; align-items: center; justify-content: center; gap: 10px;
-      padding: 13px 24px; border-radius: 99px; border: 0; cursor: pointer;
-      font-weight: 800; font-size: 1rem; text-decoration: none; color: #fff;
-      background: var(--grad); box-shadow: 0 10px 40px -10px rgba(43,143,255,.7);
-      transition: transform .2s, box-shadow .2s;
-    }
-    .pill:hover { transform: translateY(-2px); box-shadow: 0 16px 48px -10px rgba(43,143,255,.9); }
-    .pill.small { padding: 9px 18px; font-size: .9rem; }
-    .pill.ghost { background: rgba(255,255,255,.04); border: 1px solid var(--line); box-shadow: none; }
-    .pill.ghost:hover { border-color: rgba(34,211,238,.5); }
-    .pill svg { width: 18px; height: 18px; }
-    .menu-btn { display: none; background: none; border: 0; cursor: pointer; padding: 6px; }
+    .stage { position: relative; display: grid; justify-items: center; padding-bottom: 40px; }
+    .device { position: relative; width: clamp(200px, (100svh - 280px) * .46, 300px); aspect-ratio: 600 / 1300; border-radius: 44px; padding: 9px; background: linear-gradient(160deg, #1a2436, #0a101b);
+      box-shadow: 0 0 0 1px rgba(120,170,255,.28), 0 50px 120px -30px rgba(43,143,255,.6); }
+    .device img { width: 100%; height: 100%; object-fit: cover; border-radius: 36px; background: #000; }
+    .wave { position: absolute; z-index: -1; top: 38%; left: 50%; translate: -50% 0; width: min(560px, 120%); height: 120px; display: flex; align-items: center; gap: 6px; opacity: .55; }
+    .wave i { flex: 1; height: calc(var(--h) * 1%); border-radius: 99px; background: var(--grad); animation: breathe 2.4s ease-in-out infinite; animation-delay: calc(var(--i) * -90ms); }
+    @keyframes breathe { 50% { transform: scaleY(.4); } }
 
-    /* Hero: the voice sphere lives here and only here */
-    .hero { position: relative; min-height: 100svh; overflow: hidden; display: flex; align-items: flex-end; padding: 120px 0 clamp(40px, 8vh, 96px); }
-    #voice { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; }
-    .no-webgl #voice { background: radial-gradient(circle at 70% 42%, rgba(34,211,238,.28), rgba(31,116,236,.12) 26%, transparent 50%); }
-    .hero .wrap { position: relative; z-index: 1; width: 100%; }
-    .hero h1 { font-size: clamp(2.9rem, 7vw, 7.4rem); font-weight: 900; line-height: .95; letter-spacing: -0.045em; }
-    .hero h1 span { display: block; }
-    .hero-row { display: grid; grid-template-columns: 1fr minmax(320px, 400px); gap: 40px; align-items: end; margin-top: 44px; }
-    .hero-copy p { font-size: clamp(1.05rem, 1.5vw, 1.25rem); color: var(--muted); max-width: 36ch; }
-    .actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 28px; }
-    .reveal { opacity: 0; transform: translateY(24px); animation: rise 1s cubic-bezier(.2,.7,.2,1) forwards; }
-    .reveal.d1 { animation-delay: .15s; } .reveal.d2 { animation-delay: .35s; } .reveal.d3 { animation-delay: .5s; }
-    @keyframes rise { to { opacity: 1; transform: none; } }
-
-    /* Now playing card (hero) and dock share these parts */
-    .np { background: rgba(10,20,38,.62); border: 1px solid var(--line); border-radius: 24px; padding: 16px; backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); }
-    .np-top { display: grid; grid-template-columns: 72px 1fr; gap: 14px; align-items: center; }
-    .np-cover { width: 72px; height: 72px; border-radius: 14px; object-fit: cover; background: var(--deep); }
-    .np-title { font-weight: 900; line-height: 1.25; font-size: 1rem; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-    .np-chan { color: var(--muted); font-size: .88rem; margin-top: 4px; display: flex; gap: 8px; align-items: center; }
-    .np-bar { margin-top: 16px; height: 18px; display: flex; align-items: center; cursor: pointer; }
-    .np-bar div { flex: 1; height: 4px; border-radius: 4px; background: rgba(255,255,255,.12); overflow: hidden; }
-    .np-bar i { display: block; height: 100%; width: 0; background: var(--grad); border-radius: 4px; }
-    .np-ctl { display: flex; align-items: center; justify-content: space-between; margin-top: 6px; color: var(--muted); font-size: .8rem; font-variant-numeric: tabular-nums; }
-    .np-btns { display: flex; gap: 10px; align-items: center; }
-    .icon-btn { width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line); background: rgba(255,255,255,.04); display: grid; place-items: center; cursor: pointer; color: var(--text); transition: border-color .2s; }
-    .icon-btn:hover { border-color: rgba(34,211,238,.5); }
-    .icon-btn.big { width: 52px; height: 52px; border: 0; background: var(--grad); box-shadow: 0 8px 30px -8px rgba(43,143,255,.8); }
+    /* Sample player, docked over the phone in the hero and repeated as a mini player */
+    .np { position: absolute; bottom: 0; left: 50%; translate: -50% 0; width: min(380px, 100%); padding: 14px; border-radius: 22px;
+      background: rgba(12,24,44,.86); border: 1px solid var(--line-2); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); box-shadow: 0 30px 60px -24px #000; }
+    .np-top { display: grid; grid-template-columns: 56px 1fr auto; gap: 12px; align-items: center; }
+    .np-cover { width: 56px; height: 56px; border-radius: 12px; object-fit: cover; background: var(--deep); }
+    .np-title { font-weight: 900; line-height: 1.25; font-size: .95rem; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    .np-chan { color: var(--muted); font-size: .84rem; margin-top: 2px; display: flex; gap: 8px; align-items: center; }
+    .np-bar { margin-top: 12px; height: 24px; display: flex; align-items: center; cursor: pointer; }
+    .np-bar div { flex: 1; height: 4px; border-radius: 4px; background: rgba(255,255,255,.14); overflow: hidden; }
+    .np-bar i { display: block; height: 100%; width: 0; background: var(--grad); }
+    .np-foot { display: flex; justify-content: space-between; align-items: center; gap: 12px; color: var(--muted); font-size: .8rem; font-variant-numeric: tabular-nums; }
+    .np-foot a { color: var(--cyan); font-weight: 800; text-decoration: none; padding: 4px 0; }
+    .np-btns { display: flex; gap: 8px; align-items: center; }
+    .icon-btn { width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--line-2); background: rgba(255,255,255,.04); display: grid; place-items: center; cursor: pointer; color: var(--text); }
+    .icon-btn:hover { border-color: rgba(34,211,238,.6); }
+    .icon-btn.big { width: 48px; height: 48px; border: 0; background: var(--grad); box-shadow: 0 8px 26px -8px rgba(43,143,255,.9); }
     .icon-btn svg { width: 18px; height: 18px; }
-    .icon-btn.big svg { width: 22px; height: 22px; }
-    .np-note { color: var(--muted); font-size: .82rem; margin-top: 10px; }
-    .np-note a { color: var(--cyan); font-weight: 800; text-decoration: none; }
     .ico-pause { display: none; }
     .playing .ico-play { display: none; }
     .playing .ico-pause { display: block; }
+    .no-js .np-btns, .no-js .np-bar { display: none; }
+    .dock { position: fixed; left: 50%; bottom: 12px; z-index: 60; width: min(520px, calc(100vw - 24px)); display: grid; grid-template-columns: 44px 1fr auto; gap: 12px; align-items: center;
+      padding: 8px 8px 8px 10px; border-radius: 18px; background: rgba(10,20,38,.94); border: 1px solid var(--line-2); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+      box-shadow: 0 20px 50px -20px #000; transform: translate(-50%, 150%); visibility: hidden; transition: transform .4s cubic-bezier(.2,.8,.2,1), visibility .4s; }
+    .dock.show { transform: translate(-50%, 0); visibility: visible; }
+    .dock img { width: 44px; height: 44px; border-radius: 10px; object-fit: cover; }
+    .dock .np-title { -webkit-line-clamp: 1; font-size: .9rem; }
 
-    .dock {
-      position: fixed; left: 50%; bottom: 16px; z-index: 60; width: min(560px, calc(100vw - 24px));
-      display: grid; grid-template-columns: 48px 1fr auto auto; gap: 12px; align-items: center;
-      padding: 10px 12px; border-radius: 20px;
-      background: rgba(10,20,38,.86); border: 1px solid var(--line); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
-      box-shadow: 0 20px 60px -20px #000;
-      transform: translate(-50%, 140%); transition: transform .45s cubic-bezier(.2,.8,.2,1);
+    /* Rails: a swipeable row on phones, a grid on wider screens */
+    .rail { display: grid; gap: 16px; }
+    @media (max-width: 820px) {
+      .rail { grid-auto-flow: column; grid-auto-columns: var(--col, 72%); overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory;
+        margin: 0 calc(-1 * var(--gutter)); padding: 4px var(--gutter) 12px; scroll-padding: 0 var(--gutter); scrollbar-width: none; }
+      .rail::-webkit-scrollbar { display: none; }
+      .rail > * { scroll-snap-align: start; }
+      .swipe-hint { display: flex; }
     }
-    .dock.show { transform: translate(-50%, 0); }
-    .dock img { width: 48px; height: 48px; border-radius: 12px; object-fit: cover; }
-    .dock .np-title { font-size: .92rem; -webkit-line-clamp: 1; }
-    .dock .np-chan { font-size: .8rem; margin-top: 0; }
-    .bars { display: flex; gap: 3px; align-items: center; height: 26px; }
-    .bars span { width: 3px; height: 100%; border-radius: 3px; background: var(--grad); transform: scaleY(.15); transform-origin: center; }
-    .dock .np-btns { gap: 6px; }
+    .swipe-hint { display: none; align-items: center; gap: 8px; color: var(--muted); font-size: .85rem; margin-top: 4px; }
+    .swipe-hint svg { width: 16px; height: 16px; }
 
-    section { padding: clamp(88px, 14vh, 160px) 0; }
-    h2 { font-size: clamp(2.2rem, 5.2vw, 4.4rem); font-weight: 900; line-height: 1.02; letter-spacing: -0.035em; max-width: 16ch; }
-    .lede { color: var(--muted); font-size: clamp(1.05rem, 1.4vw, 1.2rem); max-width: 48ch; margin-top: 20px; }
+    /* Originals */
+    .shows { grid-template-columns: repeat(5, 1fr); --col: 42%; list-style: none; }
+    .show-card { position: relative; display: block; text-decoration: none; border-radius: 22px; }
+    .show-card img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 22px; box-shadow: 0 0 0 1px rgba(255,255,255,.08); transition: transform .35s cubic-bezier(.2,.8,.2,1), box-shadow .35s; }
+    .show-card:hover img { transform: translateY(-4px); box-shadow: 0 24px 50px -24px var(--c2), 0 0 0 1px var(--c1); }
+    .show-card .ai { position: absolute; top: 10px; right: 10px; background: rgba(5,10,20,.72); }
+    .show-card b { display: block; margin-top: 12px; font-weight: 900; font-size: 1.02rem; line-height: 1.25; }
+    .show-card span { display: block; color: var(--muted); font-size: .88rem; }
+    .shows-foot { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px 24px; margin-top: 28px; }
+    .shows-foot p { color: var(--muted); font-size: .92rem; max-width: 60ch; }
 
-    /* Press play, keep moving: a strip that moves on its own and never holds the scroll */
-    .day h2 { max-width: none; }
-    .marquee { touch-action: pan-y; cursor: grab; user-select: none; -webkit-user-select: none; }
-    .marquee:active { cursor: grabbing; }
-    .marquee img { -webkit-user-drag: none; pointer-events: none; }
-    .marquee { position: relative; margin-top: clamp(40px, 6vh, 64px); overflow: hidden;
-      -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
-              mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); }
-    .day-track { display: flex; gap: 2.5rem; width: max-content; will-change: transform; }
-    .moment { width: 20rem; flex-shrink: 0; }
-    .scene { aspect-ratio: 3 / 2; border-radius: 24px; border: 1px solid var(--line); background: radial-gradient(120% 100% at 50% 0%, rgba(31,116,236,.16), rgba(8,16,30,.6)); overflow: hidden; transition: border-color .3s; }
-    .moment:hover .scene { border-color: rgba(34,211,238,.4); }
-    .scene { position: relative; }
-    .scene img { display: block; width: 100%; height: 100%; object-fit: cover; transform: scale(1.04); transition: transform 1.2s cubic-bezier(.2,.8,.2,1); }
-    .moment:hover .scene img { transform: scale(1.1); }
-    .scene::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 55%, rgba(5,10,20,.55)); pointer-events: none; }
-    .moment time { display: block; margin-top: 20px; font-size: 3.4rem; font-weight: 900; letter-spacing: -0.05em; line-height: 1; font-variant-numeric: tabular-nums; }
-    .moment h3 { font-size: 1.25rem; font-weight: 900; margin: 10px 0 6px; }
-    .moment p { color: var(--muted); }
-    .day-foot { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-top: 28px; color: var(--muted); font-size: .9rem; }
-    .day-foot button { background: none; border: 1px solid var(--line); border-radius: 99px; padding: 6px 14px; cursor: pointer; color: var(--muted); font-weight: 700; font-size: .85rem; }
-    .hint-touch { display: none; }
-    @media (hover: none) { .hint-mouse { display: none; } .hint-touch { display: inline; } }
-    .day-foot button:hover { color: var(--text); border-color: rgba(34,211,238,.5); }
+    /* Your day */
+    .day { background: linear-gradient(180deg, transparent, rgba(11,20,36,.7) 20%, rgba(11,20,36,.7) 80%, transparent); }
+    .moments { grid-template-columns: repeat(3, 1fr); gap: 20px; --col: 80%; }
+    .moment { border-radius: 24px; overflow: hidden; background: var(--card); border: 1px solid var(--line); }
+    .moment img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
+    .moment div { padding: 18px 20px 22px; }
+    .moment time { color: var(--cyan); font-weight: 900; font-size: .95rem; font-variant-numeric: tabular-nums; letter-spacing: .02em; }
+    .moment h3 { font-size: 1.2rem; font-weight: 900; margin: 2px 0 6px; letter-spacing: -.01em; }
+    .moment p { color: var(--muted); font-size: .96rem; }
 
-    /* Join as a creator */
-    .creator .wrap { display: grid; grid-template-columns: 1.2fr 1fr; gap: clamp(32px, 6vw, 88px); align-items: center; }
-    .perks { list-style: none; display: grid; gap: 22px; margin-top: 36px; }
-    .perks li { display: grid; grid-template-columns: 44px 1fr; gap: 16px; align-items: start; }
-    .perks .pi { width: 44px; height: 44px; border-radius: 14px; border: 1px solid var(--line); background: rgba(34,211,238,.06); display: grid; place-items: center; color: var(--cyan); }
+    /* Inside the app */
+    .screens { grid-template-columns: repeat(3, 1fr); gap: 20px; --col: 74%; }
+    @media (min-width: 1100px) { .screens { grid-template-columns: repeat(6, 1fr); gap: 14px; } .screens .screen { padding: 18px 14px 18px; } .screens h3 { font-size: 1.02rem; line-height: 1.25; } .screens p { font-size: .88rem; } }
+    .screen { padding: 28px 24px 24px; border-radius: 28px; border: 1px solid var(--line); background: radial-gradient(100% 70% at 50% 0%, rgba(31,116,236,.22), transparent 70%), var(--card); }
+    .screen figure { width: min(220px, 100%); margin: 0 auto 22px; border-radius: 30px; padding: 6px; background: #0e1522; box-shadow: 0 0 0 1px rgba(120,170,255,.22), 0 30px 60px -30px rgba(43,143,255,.6); }
+    .screen figure img { width: 100%; aspect-ratio: 600 / 1300; object-fit: cover; border-radius: 25px; background: #000; }
+    .screen h3 { font-size: 1.2rem; font-weight: 900; letter-spacing: -.01em; }
+    .screen p { color: var(--muted); font-size: .96rem; margin-top: 4px; }
+    .also { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; list-style: none; }
+    .also li { display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; border-radius: 99px; border: 1px solid var(--line); background: rgba(255,255,255,.03); font-size: .92rem; font-weight: 700; }
+    .also svg { width: 16px; height: 16px; color: var(--cyan); fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+    /* Creators */
+    .creator-box { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 6vw, 80px); align-items: start; padding: clamp(28px, 5vw, 56px); border-radius: 32px; border: 1px solid var(--line);
+      background: radial-gradient(80% 100% at 100% 0%, rgba(34,211,238,.12), transparent 60%), var(--card); }
+    .creator-box .btn { margin-top: 28px; }
+    .fine { color: var(--muted); font-size: .88rem; margin-top: 14px; max-width: 44ch; }
+    .perks { list-style: none; display: grid; gap: 24px; }
+    .perks li { display: grid; grid-template-columns: 44px 1fr; gap: 16px; }
+    .perks .pi { width: 44px; height: 44px; border-radius: 14px; border: 1px solid var(--line-2); background: rgba(34,211,238,.07); display: grid; place-items: center; color: var(--cyan); }
     .perks .pi svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
-    .perks h3 { font-size: 1.1rem; font-weight: 900; }
-    .perks p { color: var(--muted); }
-    .creator .actions { margin-top: 36px; }
-    .creator h2 { max-width: none; font-size: clamp(2.1rem, 3.2vw, 3.4rem); }
-    @media (min-width: 961px) { .creator h2 span { white-space: nowrap; } }
-    .creator h2 span { display: block; }
-    .fine { color: var(--muted); font-size: .9rem; margin-top: 14px; max-width: 46ch; }
-    .dial-wrap { display: grid; justify-items: center; gap: 16px; }
-    .dial { width: min(100%, 500px); height: auto; overflow: visible; }
-    .dial text { font-family: 'Nunito', sans-serif; font-weight: 800; font-size: 14px; fill: var(--muted); transition: fill .5s; }
-    @media (max-width: 600px) { .dial text { font-size: 17px; } .dial .num { font-size: 50px; } .dial .ctr { font-size: 15px; } }
-    .dial .num { font-size: 46px; font-weight: 900; fill: var(--text); letter-spacing: -1px; }
-    .dial .ctr { font-size: 13px; font-weight: 700; fill: var(--muted); }
-    .dial .zz { fill: none; stroke: #eef4ff; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; opacity: .9; }
-    .dial .seg { fill: none; stroke-width: 24; stroke-dasharray: 1 1; stroke-dashoffset: 1; stroke: rgba(120,170,255,.16);
-      transition: stroke-dashoffset 1.2s cubic-bezier(.3,.7,.2,1), stroke .6s, filter .6s; }
-    .dial.in .seg { stroke-dashoffset: 0; }
-    .dial .seg.busy { stroke: rgba(120,170,255,.05); }
-    .dial .seg.sleep { stroke: #5a6886; }
-    .dial.lit-screen .seg.screen { stroke: rgba(238,244,255,.8); }
-    .dial.lit-ear .seg.ear { stroke: url(#dg); filter: drop-shadow(0 0 8px rgba(34,211,238,.5)); }
-    .dial.lit-screen .lbl.screen, .dial.lit-ear .lbl.ear { fill: var(--text); }
-    .dial .hand { transform-origin: 220px 220px; animation: hand 32s linear infinite; }
-    .dial .hand line { stroke: rgba(238,244,255,.3); stroke-width: 1.5; }
-    .dial .hand circle { fill: var(--cyan); filter: drop-shadow(0 0 6px #22d3ee); }
-    @keyframes hand { to { transform: rotate(360deg); } }
-    .modes { display: inline-flex; padding: 4px; border-radius: 99px; border: 1px solid var(--line); background: rgba(255,255,255,.03); }
-    .modes button { border: 0; background: none; cursor: pointer; padding: 8px 16px; border-radius: 99px; font-weight: 800; font-size: .9rem; color: var(--muted); transition: background .3s, color .3s; }
-    .modes button[aria-pressed="true"] { color: #fff; background: var(--grad); }
-    .legend { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 20px; color: var(--muted); font-size: .88rem; list-style: none; }
-    .legend li { display: flex; align-items: center; gap: 8px; }
-    .legend i { width: 18px; height: 6px; border-radius: 6px; }
-    .legend .screen i { background: rgba(238,244,255,.8); }
-    .legend .ear i { background: var(--grad); box-shadow: 0 0 10px rgba(34,211,238,.5); }
-    .legend .busy i { background: rgba(120,170,255,.18); }
-    .legend .sleep i { background: #5a6886; }
-    .dial-note { color: var(--muted); font-size: .8rem; }
+    .perks h3 { font-size: 1.08rem; font-weight: 900; }
+    .perks p { color: var(--muted); font-size: .96rem; }
 
-    /* Quiet texture so the lower sections are not flat */
-    body::before { content: ''; position: fixed; inset: 0; z-index: -1; pointer-events: none;
-      background-image: radial-gradient(rgba(120,170,255,.10) 1px, transparent 1.3px); background-size: 30px 30px;
-      -webkit-mask-image: radial-gradient(ellipse 80% 70% at 50% 50%, #000 30%, transparent 80%);
-              mask-image: radial-gradient(ellipse 80% 70% at 50% 50%, #000 30%, transparent 80%); }
-    .creator, .tour { position: relative; overflow-x: clip; }
-    .creator::before, .tour::before { content: ''; position: absolute; pointer-events: none; z-index: -1; border-radius: 50%; filter: blur(40px); }
-    .creator::before { width: 640px; height: 640px; right: -120px; top: 10%; background: radial-gradient(closest-side, rgba(31,116,236,.18), transparent); }
-    .tour::before { width: 900px; height: 900px; left: -300px; top: 20%; background: radial-gradient(closest-side, rgba(34,211,238,.10), transparent); }
-
-    /* Phone tour */
-    .tour .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
-    .tour-intro { min-height: 60vh; display: flex; flex-direction: column; justify-content: center; }
-    .step { min-height: 100vh; display: flex; flex-direction: column; justify-content: center; max-width: 30rem; opacity: .25; transition: opacity .5s; }
-    .step.on { opacity: 1; }
-    .step h3 { font-size: clamp(1.8rem, 3.2vw, 2.7rem); font-weight: 900; letter-spacing: -0.03em; line-height: 1.05; }
-    .step p { color: var(--muted); font-size: 1.12rem; margin-top: 14px; }
-    .stage { position: sticky; top: 0; height: 100svh; padding-top: 72px; display: grid; place-items: center; perspective: 1400px; }
-    .stage::before { content: ''; position: absolute; width: 70%; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle, rgba(31,116,236,.35), transparent 65%); filter: blur(20px); }
-    .tilt { position: relative; transform-style: preserve-3d; transition: transform .25s ease-out; }
-    .stage::after { content: ''; position: absolute; width: min(560px, 46vw); aspect-ratio: 1; border-radius: 50%; border: 1px solid rgba(120,170,255,.08); box-shadow: 0 0 0 60px rgba(120,170,255,.02), 0 0 0 120px rgba(120,170,255,.015); pointer-events: none; }
-    .float { position: absolute; display: flex; align-items: center; gap: 12px; padding: 12px 16px 12px 12px; border-radius: 18px; width: max-content; max-width: 250px;
-      background: rgba(12,24,44,.78); border: 1px solid rgba(120,170,255,.22); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
-      box-shadow: 0 24px 50px -20px #000; transition: opacity .4s, translate .4s; }
-    .float.a { left: 74%; top: 16%; transform: translateZ(70px); }
-    .float.b { right: 74%; bottom: 14%; transform: translateZ(50px); }
-    .float.out { opacity: 0; translate: 0 10px; }
-    .float .fi { width: 40px; height: 40px; border-radius: 12px; background: var(--grad); display: grid; place-items: center; flex-shrink: 0; }
-    .float .fi svg { width: 20px; height: 20px; fill: none; stroke: #fff; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
-    .float b { display: block; font-weight: 900; font-size: .95rem; line-height: 1.2; }
-    .float div span { display: block; color: var(--muted); font-size: .8rem; line-height: 1.3; margin-top: 2px; }
-    .phone { --w: min(300px, 40vw, (100svh - 120px) * .46); --t: 14px; position: relative; width: var(--w); aspect-ratio: 1440 / 3120; transform-style: preserve-3d; }
-    .phone .face { position: absolute; inset: 0; border-radius: calc(var(--w) * .13); backface-visibility: hidden; }
-    .phone .front { background: #000; border: 7px solid #10151f; overflow: hidden; transform: translateZ(calc(var(--t) / 2)); box-shadow: 0 0 0 1px rgba(120,170,255,.25), 0 40px 120px -30px rgba(43,143,255,.55); }
-    .phone .front img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-    .phone .back { background: linear-gradient(150deg, #0e1a30, #070d18); border: 1px solid rgba(120,170,255,.2); transform: rotateY(180deg) translateZ(calc(var(--t) / 2)); display: grid; place-items: center; }
-    .phone .back img { width: 38%; }
-    .phone .edge { position: absolute; top: 6%; bottom: 6%; width: var(--t); left: calc(50% - var(--t) / 2); background: linear-gradient(#1a2436, #0c121d); border-radius: 6px; }
-    .phone .edge.l { transform: rotateY(-90deg) translateZ(calc(var(--w) / 2 - 2px)); }
-    .phone .edge.r { transform: rotateY(90deg) translateZ(calc(var(--w) / 2 - 2px)); }
-    .also { margin-top: 18px; display: grid; gap: 10px; color: var(--muted); list-style: none; }
-    .also li { display: flex; gap: 10px; align-items: baseline; }
-    .also li::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: var(--cyan); flex-shrink: 0; transform: translateY(-2px); }
-
-    /* Originals ring */
-    @view-transition { navigation: auto; }
-    ::view-transition-group(*) { animation-duration: .55s; animation-timing-function: cubic-bezier(.2, .8, .2, 1); }
-    @property --oc1 { syntax: '<color>'; inherits: true; initial-value: #22d3ee; }
-    @property --oc2 { syntax: '<color>'; inherits: true; initial-value: #1f74ec; }
-    :root { interpolate-size: allow-keywords; }
-    .originals { text-align: center; overflow: hidden; position: relative; transition: --oc1 .9s ease, --oc2 .9s ease; }
-    .originals::before { content: ''; position: absolute; left: 50%; top: 55%; width: min(1100px, 120vw); aspect-ratio: 2 / 1; translate: -50% -50%; background: radial-gradient(closest-side, color-mix(in srgb, var(--oc2) 32%, transparent), transparent); pointer-events: none; }
-    .originals h2, .originals .lede { margin-left: auto; margin-right: auto; }
-    .ring-stage { --r: clamp(240px, 32vw, 420px); position: relative; height: clamp(300px, 40vw, 420px); perspective: 1600px; margin-top: 32px; cursor: grab; touch-action: pan-y; user-select: none; }
-    .ring-stage:active { cursor: grabbing; }
-    .ring { position: relative; width: 100%; height: 100%; transform-style: preserve-3d; transform: translateZ(calc(-1 * var(--r))); }
-    .chan { --cw: clamp(130px, 14vw, 180px); position: absolute; left: 50%; top: 50%; width: var(--cw); margin-left: calc(var(--cw) / -2); translate: 0 -50%; text-decoration: none; display: block; }
-    .chan img { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 28px; border: 1px solid var(--line); box-shadow: 0 30px 60px -30px #000; }
-    .chan .ai { position: absolute; top: 10px; right: 10px; background: rgba(5,10,20,.75); backdrop-filter: blur(6px); }
-    .chan .nm { display: block; margin-top: 12px; font-weight: 800; font-size: 1rem; }
-    .chan-info { min-height: 7.5em; margin-top: 8px; position: relative; }
-    .chan-info h3 { font-size: 1.6rem; font-weight: 900; letter-spacing: -0.02em; background: linear-gradient(100deg, var(--oc1), var(--oc2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
-    .originals .more-shows { display: inline-block; margin-top: 18px; color: var(--text); font-weight: 800; position: relative; }
-    .faq .wrap { max-width: 820px; }
+    /* FAQ */
+    .faq-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: clamp(28px, 6vw, 80px); align-items: start; }
     .faq details { border-bottom: 1px solid var(--line); }
-    .faq summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; gap: 16px; align-items: center; padding: 20px 0; font-weight: 800; font-size: clamp(1.02rem, 1.6vw, 1.2rem); }
+    .faq details:first-child { border-top: 1px solid var(--line); }
+    .faq summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; gap: 16px; align-items: center; padding: 20px 0; min-height: 44px; font-weight: 800; font-size: clamp(1.02rem, 1.5vw, 1.12rem); }
     .faq summary::-webkit-details-marker { display: none; }
-    .faq summary::after { content: ""; flex: none; width: 10px; height: 10px; border-right: 2px solid var(--cyan); border-bottom: 2px solid var(--cyan); rotate: 45deg; translate: 0 -3px; transition: rotate .3s, translate .3s; }
+    .faq summary::after { content: ''; flex: none; width: 10px; height: 10px; border-right: 2px solid var(--cyan); border-bottom: 2px solid var(--cyan); rotate: 45deg; translate: 0 -3px; transition: rotate .3s, translate .3s; }
     .faq details[open] summary::after { rotate: 225deg; translate: 0 3px; }
-    .faq details p { color: var(--muted); padding: 0 0 20px; max-width: 64ch; }
-    .faq details::details-content { block-size: 0; overflow: clip; transition: block-size .35s, content-visibility .35s allow-discrete; }
-    .faq details[open]::details-content { block-size: auto; }
-    .chan-info p { color: var(--muted); margin: 4px auto 0; max-width: 44ch; }
-    .chan-info a { color: var(--oc1); font-weight: 800; text-decoration: none; display: inline-block; margin-top: 8px; }
-    .chan-info a:hover { text-decoration: underline; }
-    .ring-hint { color: var(--muted); font-size: .85rem; position: relative; }
-    @media (hover: none) { .ring-hint { display: none; } }
+    .faq details p { color: var(--muted); padding: 0 0 20px; max-width: 62ch; }
 
-    /* Download */
-    .download { text-align: center; }
-    .download .wrap { display: grid; justify-items: center; gap: 28px; }
-    .download h2 { max-width: none; }
-    .download h2 span { display: block; }
-    .download .actions { justify-content: center; margin-top: 0; }
-    .beacon { position: relative; width: 120px; height: 120px; display: grid; place-items: center; margin-bottom: 8px; }
-    .beacon img { width: 120px; height: 120px; position: relative; z-index: 1; }
-    .beacon span { position: absolute; inset: 0; border-radius: 30%; border: 1.5px solid #2b8fff; animation: beacon 3.6s ease-out infinite; }
-    .beacon span:nth-child(2) { animation-delay: 1.2s; } .beacon span:nth-child(3) { animation-delay: 2.4s; }
-    @keyframes beacon { from { transform: scale(1); opacity: .7; } to { transform: scale(2.6); opacity: 0; } }
-
-    footer { border-top: 1px solid var(--line); padding: 32px 0 40px; }
-    footer .wrap { display: flex; flex-wrap: wrap; gap: 20px; justify-content: space-between; align-items: center; }
-    footer small { color: var(--muted); font-size: .82rem; }
-    .foot-links { display: flex; flex-wrap: wrap; gap: 22px; }
-    .foot-links a { color: var(--muted); text-decoration: none; font-size: .9rem; }
-    .foot-links a:hover { color: var(--text); }
-    body.docked footer { padding-bottom: 110px; }
-
-    @media (max-width: 960px) {
-      .hero-row { grid-template-columns: 1fr; }
-      .creator .wrap { grid-template-columns: 1fr; }
-    }
-    @media (max-width: 860px) {
-      .nav-links { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; align-items: flex-start; gap: 18px; padding: 20px var(--gutter) 28px; background: rgba(5,10,20,.96); }
-      .nav-links.open { display: flex; }
-      .menu-btn { display: block; }
-      .hero { padding-top: 42svh; }
-      .dock { grid-template-columns: 44px 1fr auto; }
-      .dock .bars { display: none; }
-    }
-    /* Stacked tour only on portrait screens; a zoomed-in laptop is short and wide and keeps text beside the phone. */
-    @media (max-width: 860px) and (orientation: portrait) {
-      /* one pinned panel: phone on top, the active text fading in below */
-      .tour { padding: 0; height: calc(100svh + 6 * 60svh); }
-      .tour .wrap { position: sticky; top: 0; height: 100svh; display: flex; flex-direction: column; gap: 0; padding-top: 64px; padding-bottom: 20px; }
-      .stage { position: relative; top: auto; flex: 1 1 auto; height: auto; min-height: 0; padding-top: 0; }
-      .stage::after { display: none; }
-      .phone { --w: min(176px, 40vw, (100svh - 64px - 36svh - 40px) * .46); }
-      .tour-steps { position: relative; flex: 0 0 36svh; }
-      .tour-intro, .step { position: absolute; inset: 0; min-height: 0; max-width: none; justify-content: flex-start; opacity: 0; transform: translateY(10px); transition: opacity .4s, transform .4s; pointer-events: none; }
-      .tour-intro.on, .step.on { opacity: 1; transform: none; pointer-events: auto; }
-      .tour-intro h2 { font-size: 1.75rem; }
-      .float { max-width: 150px; padding: 7px 10px 7px 7px; gap: 8px; border-radius: 14px; }
-      .float .fi { width: 28px; height: 28px; border-radius: 9px; }
-      .float .fi svg { width: 15px; height: 15px; }
-      .float b { font-size: .74rem; }
-      .float div span { font-size: .64rem; }
-      .float.a { left: 68%; top: 8%; }
-      .float.b { right: 68%; bottom: 10%; }
-    }
-    @media (max-height: 560px) {
-      .step { min-height: 80vh; }
-      .step h3 { font-size: 1.6rem; }
-    }
     /* Creator application dialog */
-    .apply { margin: auto; width: min(520px, calc(100vw - 24px)); max-height: calc(100svh - 24px); padding: 0; border: 1px solid rgba(120,170,255,.22); border-radius: 28px;
-      background: linear-gradient(160deg, #0e1a30, #070d18); color: var(--text); box-shadow: 0 40px 120px -30px #000, 0 0 80px -40px rgba(43,143,255,.6); overflow: auto; }
-    .apply::backdrop { background: rgba(3,6,12,.72); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
-    .apply[open] { animation: popIn .35s cubic-bezier(.2,.8,.2,1); }
-    @keyframes popIn { from { opacity: 0; transform: translateY(16px) scale(.98); } }
+    .apply { margin: auto; width: min(520px, calc(100vw - 24px)); max-height: calc(100svh - 24px); padding: 0; border: 1px solid var(--line-2); border-radius: 28px;
+      background: linear-gradient(160deg, #0e1a30, #070d18); color: var(--text); box-shadow: 0 40px 120px -30px #000; overflow: auto; }
+    .apply::backdrop { background: rgba(3,6,12,.75); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
     .apply form, .apply .done { padding: 28px 28px 24px; }
     .apply-head { display: flex; justify-content: space-between; align-items: start; gap: 16px; }
-    .apply h3 { font-size: 1.5rem; font-weight: 900; letter-spacing: -0.02em; line-height: 1.15; }
+    .apply h3 { font-size: 1.5rem; font-weight: 900; letter-spacing: -.02em; line-height: 1.15; }
     .apply .sub { color: var(--muted); font-size: .95rem; margin-top: 6px; }
-    .apply .x { flex-shrink: 0; width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--line); background: rgba(255,255,255,.04); display: grid; place-items: center; cursor: pointer; color: var(--muted); }
-    .apply .x:hover { color: var(--text); }
+    .apply .x { flex-shrink: 0; width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--line); background: rgba(255,255,255,.04); display: grid; place-items: center; cursor: pointer; color: var(--muted); }
     .apply .x svg { width: 16px; height: 16px; }
-    .apply label { display: block; font-weight: 800; font-size: .9rem; margin: 20px 0 8px; }
+    .apply label { display: block; font-weight: 800; font-size: .92rem; margin: 20px 0 8px; }
     .apply label small { font-weight: 600; color: var(--muted); font-size: .85rem; }
-    .apply .hint { color: var(--muted); font-size: .82rem; margin: -2px 0 8px; }
-    .apply input { width: 100%; font: 600 1rem 'Nunito', sans-serif; color: var(--text); background: rgba(255,255,255,.04); border: 1px solid rgba(120,170,255,.18); border-radius: 14px; padding: 12px 14px; outline: none; transition: border-color .2s, background .2s; }
-    .apply input::placeholder { color: rgba(142,163,194,.6); }
+    .apply .hint { color: var(--muted); font-size: .85rem; margin: -2px 0 8px; }
+    .apply input { width: 100%; font: 600 1rem 'Nunito', sans-serif; color: var(--text); background: rgba(255,255,255,.04); border: 1px solid var(--line-2); border-radius: 14px; padding: 12px 14px; min-height: 48px; outline: none; }
+    .apply input::placeholder { color: rgba(157,176,204,.7); }
     .apply input:focus { border-color: var(--cyan); background: rgba(34,211,238,.05); }
     .apply .link-row { display: flex; gap: 8px; margin-bottom: 8px; }
-    .apply .link-row button { flex-shrink: 0; width: 44px; border-radius: 14px; border: 1px solid var(--line); background: none; color: var(--muted); cursor: pointer; font-size: 1.2rem; }
-    .apply .add { border: 0; background: none; color: var(--cyan); font-weight: 800; cursor: pointer; padding: 4px 0; font-size: .9rem; }
+    .apply .link-row button { flex-shrink: 0; width: 48px; border-radius: 14px; border: 1px solid var(--line); background: none; color: var(--muted); cursor: pointer; font-size: 1.2rem; }
+    .apply .add { border: 0; background: none; color: var(--cyan); font-weight: 800; cursor: pointer; padding: 10px 0; font-size: .92rem; }
     .apply [hidden] { display: none !important; }
     .apply .hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
-    .apply .err { color: #ff8a8a; font-size: .9rem; margin-top: 16px; min-height: 1.2em; }
+    .apply .err { color: #ff9a9a; font-size: .92rem; margin-top: 16px; min-height: 1.2em; }
     .apply .send { width: 100%; margin-top: 12px; }
     .apply .send[disabled] { opacity: .6; cursor: wait; transform: none; }
     .apply .done { text-align: center; display: grid; justify-items: center; gap: 12px; padding-top: 40px; padding-bottom: 32px; }
-    .apply .tick { width: 64px; height: 64px; border-radius: 50%; background: var(--grad); display: grid; place-items: center; box-shadow: 0 10px 40px -10px rgba(43,143,255,.8); }
+    .apply .tick { width: 64px; height: 64px; border-radius: 50%; background: var(--grad); display: grid; place-items: center; }
     .apply .tick svg { width: 30px; height: 30px; }
-    .apply .ref { font-weight: 900; font-size: 1.1rem; letter-spacing: .04em; padding: 8px 16px; border-radius: 12px; border: 1px dashed rgba(120,170,255,.4); }
+    .apply .ref { font-weight: 900; font-size: 1.1rem; letter-spacing: .04em; padding: 8px 16px; border-radius: 12px; border: 1px dashed var(--line-2); }
     .apply .done p { color: var(--muted); max-width: 36ch; }
+    .no-js #open-apply { display: none; }
 
-    @media (max-width: 600px) {
-      :root { --gutter: 20px; }
-      section { padding: 72px 0; }
-      h2 { font-size: clamp(1.85rem, 8.4vw, 2.3rem); }
-      .lede { font-size: 1rem; margin-top: 14px; }
-      .nav-in { height: 60px; }
-      .brand { font-size: 1.1rem; }
-      .brand img { width: 30px; height: 30px; }
-      .hero { padding-top: 38svh; padding-bottom: 36px; }
-      .hero h1 { font-size: 9.1vw; line-height: 1.02; letter-spacing: -0.035em; }
-      .hero-row { margin-top: 22px; gap: 22px; }
-      .hero-copy p { font-size: 1rem; }
-      .actions { margin-top: 20px; gap: 10px; }
-      .pill { padding: 12px 20px; font-size: .95rem; }
-      .hero .actions .pill.ghost { display: none; }
-      .np { padding: 14px; border-radius: 20px; }
-      .np-top { grid-template-columns: 60px 1fr; gap: 12px; }
-      .np-cover { width: 60px; height: 60px; }
-      .np-title { font-size: .95rem; }
-      .marquee { margin-top: 28px; }
-      .day-track { gap: 16px; }
-      .moment { width: 72vw; }
-      .scene { border-radius: 18px; }
-      .moment time { font-size: 2.4rem; margin-top: 14px; }
-      .moment h3 { font-size: 1.1rem; margin: 6px 0 4px; }
-      .moment p { font-size: .92rem; }
-      .day-foot { margin-top: 18px; font-size: .82rem; }
-      .perks { gap: 18px; margin-top: 26px; }
-      .perks li { grid-template-columns: 38px 1fr; gap: 12px; }
-      .perks .pi { width: 38px; height: 38px; border-radius: 12px; }
-      .perks h3 { font-size: 1rem; }
-      .perks p { font-size: .92rem; }
-      .creator .wrap { gap: 40px; }
-      .creator h2 { font-size: clamp(1.85rem, 8.4vw, 2.3rem); }
-      .legend { font-size: .82rem; gap: 6px 14px; }
-      .modes button { padding: 7px 14px; font-size: .85rem; }
-      .step h3 { font-size: 1.5rem; }
-      .step p { font-size: 1rem; }
-      .ring-stage { --r: 200px; height: 180px; margin-top: 40px; perspective: 900px; }
-      .chan { --cw: 108px; }
-      .chan .nm { display: none; }
-      .chan .ai { top: 6px; right: 6px; font-size: .65rem; padding: 0 6px; }
-      .chan-info { margin-top: 18px; }
-      .chan img { border-radius: 20px; }
-      .chan .nm { font-size: .85rem; margin-top: 8px; }
-      .chan-info h3 { font-size: 1.3rem; }
-      .chan-info p { font-size: .95rem; }
-      .beacon, .beacon img { width: 84px; height: 84px; }
-      .download .wrap { gap: 20px; }
-      footer .wrap { flex-direction: column; align-items: flex-start; gap: 14px; }
-      .foot-links { gap: 16px; }
-      .dock { bottom: 10px; padding: 8px 10px; }
+    body.bar-up .foot { padding-bottom: 110px; }
+
+    @media (max-width: 960px) {
+      .hero-grid, .creator-box, .faq-grid { grid-template-columns: 1fr; }
+      .hero-copy { text-align: left; }
+      .shows { grid-template-columns: repeat(4, 1fr); }
+    }
+    @media (max-width: 820px) {
+      .hero { padding-top: 32px; }
+      .stage { margin-top: 8px; }
+      .device { width: min(250px, 64vw); border-radius: 38px; padding: 8px; }
+      .device img { border-radius: 31px; }
+      .section-head { margin-bottom: 24px; }
+    }
+    @media (max-width: 420px) {
+      .hero h1 { font-size: clamp(2.3rem, 11vw, 2.8rem); }
+      .np { padding: 12px; }
+      .np-top { grid-template-columns: 48px 1fr auto; gap: 10px; }
+      .np-cover { width: 48px; height: 48px; }
       .apply form, .apply .done { padding: 22px 20px 20px; }
     }
-
-    @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after { animation: none !important; }
-      @view-transition { navigation: none; }
-      .reveal { opacity: 1; transform: none; }
-      .marquee { -webkit-mask-image: none; mask-image: none; padding: 0 var(--gutter); }
-      .day-track { flex-wrap: wrap; width: auto; transform: none !important; }
-      .day-track [aria-hidden] { display: none; }
-      .day-foot button { display: none; }
-    }
+    @media (max-width: 820px) { .rail.shows, .rail.moments, .rail.screens { grid-template-columns: none; } }
+    @media (prefers-reduced-motion: reduce) { .reveal { animation: none; } }
   </style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-<nav id="nav">
+<header class="nav">
   <div class="wrap nav-in">
-    <a class="brand" href="#top" aria-label="AudioVibe home">
-      <img class="icon-tile" src="assets/av-icon.png" alt="" width="34" height="34" />
-      <span>Audio<span class="grad">Vibe</span></span>
-    </a>
-    <button class="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="links">
-      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    <a class="brand" href="/" aria-label="AudioVibe home"><img src="/assets/av-icon.png" alt="" width="32" height="32" /><span>Audio<span class="grad">Vibe</span></span></a>
+    <nav aria-label="Main">
+      <ul class="nav-links" id="links">
+        <li><a href="/shows/">Shows</a></li>
+        <li><a href="#app">The app</a></li>
+        <li><a href="#creators">For creators</a></li>
+        <li><a href="/support.html">Support</a></li>
+      </ul>
+    </nav>
+    <a class="btn small" href="#download">Get the app</a>
+    <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="links">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
     </button>
-    <ul class="nav-links" id="links">
-      <li><a href="#day">Your day</a></li>
-      <li><a href="#creators">For creators</a></li>
-      <li><a href="#tour">The app</a></li>
-      <li><a href="shows/">Shows</a></li>
-      <li><a href="support.html">Support</a></li>
-      <li><a class="pill small" href="#download">Get the app</a></li>
-    </ul>
   </div>
-</nav>
+</header>
 
-<main id="top">
-  <section class="hero" aria-label="AudioVibe">
-    <canvas id="voice" aria-hidden="true"></canvas>
-    <div class="wrap">
-      <h1>
-        <span class="reveal">Your eyes are busy.</span>
-        <span class="reveal d1 grad">Your ears are free.</span>
-      </h1>
-      <div class="hero-row">
-        <div class="hero-copy reveal d2">
-          <p>AudioVibe is a feed you listen to. Stories, news, science, comedy and calm, for the hours you can't look at a screen.</p>
-          <div class="actions">
-            <a class="pill" data-store="play" href="https://play.google.com/store/apps/details?id=co.audiovibe&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dsite%26utm_campaign%3Dhero" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M5 3.5v17l15-8.5z"/></svg>
-              Get it on Google Play
-            </a>
-            <a class="pill" data-store="ios" href="https://apps.apple.com/app/id6773122040" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6c1.2-2.2 3-3.4 5-3.3.2 2-.6 3.7-1.9 4.9"/><path d="M18.7 16.5c-.7 1.7-1.6 3.3-2.9 4.4-.9.8-2 .9-3 .4-1-.5-2.1-.5-3.1 0-1 .5-2.1.4-3-.4C4.4 18.7 3 15.3 3 12.4 3 9.2 5.1 7.4 7.4 7.4c1.1 0 2 .4 2.8.7.6.2 1 .2 1.6 0 .8-.3 1.8-.7 3-.7 1.7 0 3.2.8 4.1 2.1-2 1.3-2.4 4.2-.2 5.7z"/></svg>
-              Download on the App Store
-            </a>
-          </div>
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow reveal">Free on Android and iPhone</span>
+        <h1 id="hero-title"><span class="reveal">Your eyes are busy.</span> <span class="reveal d1 grad">Your ears are free.</span></h1>
+        <p class="lede reveal d2">AudioVibe is a feed you listen to. Short stories, science, history, mysteries and the news, for the hours you can't look at a screen.</p>
+        <div class="badges reveal d3">
+          <a class="badge" data-store="play" href="https://play.google.com/store/apps/details?id=co.audiovibe&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dsite%26utm_campaign%3Dhero" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.5v17l15-8.5z"/><path d="M5 3.5l10 11M5 20.5l10-11"/></svg>
+            <span><small>GET IT ON</small><b>Google Play</b></span>
+          </a>
+          <a class="badge" data-store="ios" href="https://apps.apple.com/app/id6773122040" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6c1.2-2.2 3-3.4 5-3.3.2 2-.6 3.7-1.9 4.9"/><path d="M18.7 16.5c-.7 1.7-1.6 3.3-2.9 4.4-.9.8-2 .9-3 .4-1-.5-2.1-.5-3.1 0-1 .5-2.1.4-3-.4C4.4 18.7 3 15.3 3 12.4 3 9.2 5.1 7.4 7.4 7.4c1.1 0 2 .4 2.8.7.6.2 1 .2 1.6 0 .8-.3 1.8-.7 3-.7 1.7 0 3.2.8 4.1 2.1-2 1.3-2.4 4.2-.2 5.7z"/></svg>
+            <span><small>Download on the</small><b>App Store</b></span>
+          </a>
         </div>
-        <div class="np reveal d3" id="np" aria-label="Sample player">
+        <p class="badges-note reveal d3">Free to download. Free to listen.</p>
+      </div>
+
+      <div class="stage reveal d2">
+        <div class="wave" aria-hidden="true">
+          <i style="--h:30;--i:0"></i><i style="--h:55;--i:1"></i><i style="--h:40;--i:2"></i><i style="--h:80;--i:3"></i><i style="--h:60;--i:4"></i><i style="--h:95;--i:5"></i><i style="--h:50;--i:6"></i><i style="--h:70;--i:7"></i><i style="--h:35;--i:8"></i><i style="--h:85;--i:9"></i><i style="--h:45;--i:10"></i><i style="--h:65;--i:11"></i><i style="--h:30;--i:12"></i><i style="--h:75;--i:13"></i><i style="--h:50;--i:14"></i><i style="--h:90;--i:15"></i><i style="--h:40;--i:16"></i><i style="--h:60;--i:17"></i><i style="--h:25;--i:18"></i><i style="--h:55;--i:19"></i>
+        </div>
+        <div class="device"><img src="/assets/shots/for-you.webp" alt="The AudioVibe For You feed, playing a short story" width="600" height="1300" fetchpriority="high" /></div>
+        <div class="np" id="np" aria-label="Sample player">
           <div class="np-top">
-            <img class="np-cover" data-np="cover" alt="" width="72" height="72" />
-            <div>
-              <div class="np-title" data-np="title"></div>
-              <div class="np-chan"><span data-np="chan"></span><span class="ai">AI</span></div>
+            <img class="np-cover" data-np="cover" src="/assets/shorts/microwave.webp" alt="" width="56" height="56" />
+            <div style="min-width:0">
+              <div class="np-title" data-np="title">The Microwave Oven: The Melted Chocolate Bar</div>
+              <div class="np-chan"><span data-np="chan">Eureka Tales</span><span class="ai" title="Written and voiced with AI">AI</span></div>
             </div>
-          </div>
-          <div class="np-bar" data-np="seek" role="slider" aria-label="Seek" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div><i data-np="fill"></i></div></div>
-          <div class="np-ctl">
-            <span><span data-np="cur">0:00</span> / <span data-np="dur">0:00</span></span>
             <div class="np-btns">
-              <button class="icon-btn big" data-np="toggle" aria-label="Play">
+              <button class="icon-btn big" type="button" data-np="toggle" aria-label="Play">
                 <svg class="ico-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M7 4.5v15l12-7.5z"/></svg>
                 <svg class="ico-pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M8 5v14M16 5v14"/></svg>
               </button>
-              <button class="icon-btn" data-np="next" aria-label="Next short">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l10 7-10 7zM19 5v14"/></svg>
-              </button>
             </div>
           </div>
-          <p class="np-note">Real shorts from the app. <a data-np="link" href="#" target="_blank" rel="noopener">Open this one</a></p>
+          <div class="np-bar" data-np="seek" role="slider" aria-label="Seek" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div><i data-np="fill"></i></div></div>
+          <div class="np-foot">
+            <span><span data-np="cur">0:00</span> / <span data-np="dur">1:37</span></span>
+            <span class="np-btns">
+              <a data-np="link" href="https://api.audiovibe.co/@eurekatales/audio/62a879cd-305a-4a0f-ba60-6b4409218fcb" target="_blank" rel="noopener">Open in browser</a>
+              <button class="icon-btn" type="button" data-np="next" aria-label="Next short"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l10 7-10 7zM19 5v14"/></svg></button>
+            </span>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="day" id="day">
+  <section class="section" id="shows" aria-labelledby="shows-title" style="padding-top:clamp(32px,5vw,64px)">
     <div class="wrap">
-      <h2>Press play. Keep moving.</h2>
-      <p class="lede">Driving, walking, running, cooking, falling asleep. AudioVibe plays through the parts of the day when your eyes are busy.</p>
-    </div>
-    <div class="marquee">
-      <div class="day-track" id="day-track">
-        <article class="moment">
-          <div class="scene"><img src="assets/day/drive.webp" alt="" width="960" height="640" loading="lazy" /></div>
-          <time>07:40</time><h3>Driving in</h3><p>The world's news in under two minutes, from The Global Thread.</p>
-        </article>
-        <article class="moment">
-          <div class="scene"><img src="assets/day/walk.webp" alt="" width="960" height="640" loading="lazy" /></div>
-          <time>12:30</time><h3>Walking the dog</h3><p>Autoscroll moves the feed on by itself. One tap at the door is the only tap.</p>
-        </article>
-        <article class="moment">
-          <div class="scene"><img src="assets/day/underground.webp" alt="" width="960" height="640" loading="lazy" /></div>
-          <time>15:05</time><h3>Underground, no signal</h3><p>Downloads keep playing offline. Sort them into folders for the commute, the run and bedtime.</p>
-        </article>
-        <article class="moment">
-          <div class="scene"><img src="assets/day/run.webp" alt="" width="960" height="640" loading="lazy" /></div>
-          <time>18:15</time><h3>On a run</h3><p>Skip back ten seconds from the lock screen or your headphones, without breaking stride.</p>
-        </article>
-        <article class="moment">
-          <div class="scene"><img src="assets/day/cook.webp" alt="" width="960" height="640" loading="lazy" /></div>
-          <time>19:40</time><h3>Cooking</h3><p>A series moves to the next episode on its own and remembers exactly where you stopped.</p>
-        </article>
-        <article class="moment">
-          <div class="scene"><img src="assets/day/sleep.webp" alt="" width="960" height="640" loading="lazy" /></div>
-          <time>23:10</time><h3>Lights out</h3><p>Set the sleep timer. It fades out and stops, so you don't have to reach for the phone.</p>
-        </article>
+      <div class="section-head">
+        <span class="eyebrow">AudioVibe Originals</span>
+        <h2 class="title" id="shows-title" style="margin-top:10px">Ten shows to start with</h2>
+        <p class="lede">Science, myths, mysteries, history, true crime and more. Made in our own studio, free in the app, and many episodes play right here in your browser.</p>
       </div>
-    </div>
-    <div class="wrap day-foot">
-      <span class="hover-hint"><span class="hint-mouse">Drag it, or hover over a card to slow it down.</span><span class="hint-touch">Swipe it to move through the day.</span></span>
-      <button type="button" id="day-toggle" aria-pressed="false">Pause</button>
+      <!-- shows:start (filled in by scripts/build-shows.mjs from data/shows.json) -->
+      <ul class="rail shows" role="list">
+        <li><a class="show-card" style="--c1:#c6f36b;--c2:#22a35a" href="/shows/eureka-tales/"><img src="/assets/channels/eureka-tales.webp" alt="" width="320" height="320" loading="lazy" style="view-transition-name:art-eureka-tales" /><span class="ai" title="Written and voiced with AI">AI</span><b>Eureka Tales</b><span>Science stories</span></a></li>
+        <li><a class="show-card" style="--c1:#ffe27a;--c2:#d99a0b" href="/shows/mythic-archives/"><img src="/assets/channels/mythic-archives.webp" alt="" width="320" height="320" loading="lazy" style="view-transition-name:art-mythic-archives" /><span class="ai" title="Written and voiced with AI">AI</span><b>Mythic Archives</b><span>Myths and legends</span></a></li>
+        <li><a class="show-card" style="--c1:#b9f3ff;--c2:#4f7f99" href="/shows/unknown-hour/"><img src="/assets/channels/unknown-hour.webp" alt="" width="320" height="320" loading="lazy" style="view-transition-name:art-unknown-hour" /><span class="ai" title="Written and voiced with AI">AI</span><b>The Unknown Hour</b><span>Unexplained mysteries</span></a></li>
+        <li><a class="show-card" style="--c1:#f3dcae;--c2:#b9772e" href="/shows/hidden-history/"><img src="/assets/channels/hidden-history.webp" alt="" width="320" height="320" loading="lazy" style="view-transition-name:art-hidden-history" /><span class="ai" title="Written and voiced with AI">AI</span><b>Hidden History</b><span>History</span></a></li>
+        <li><a class="show-card" style="--c1:#5eead4;--c2:#0e8fb8" href="/shows/global-thread/"><img src="/assets/channels/global-thread.webp" alt="" width="320" height="320" loading="lazy" style="view-transition-name:art-global-thread" /><span class="ai" title="Written and voiced with AI">AI</span><b>The Global Thread</b><span>Geopolitics</span></a></li>
+        <li><a class="show-card" style="--c1:#ffb067;--c2:#e5560f" href="/shows/business-decoded/"><img src="/assets/channels/business-decoded.webp" alt="" width="320" height="320" loading="lazy" style="view-transition-name:art-business-decoded" /><span class="ai" title="Written and voiced with AI">AI</span><b>Business Decoded</b><span>Business stories</span></a></li>
+        <li><a class="show-card" style="--c1:#9fd8ff;--c2:#3b6fe6" href="/shows/psyche-session/"><img src="/assets/channels/psyche-session.webp" alt="" width="320" height="320" loading="lazy" style="view-transition-name:art-psyche-session" /><span class="ai" title="Written and voiced with AI">AI</span><b>Psyche Session</b><span>Psychology</span></a></li>
+        <li><a class="show-card" style="--c1:#ffb3c1;--c2:#e8506e" href="/shows/spellbound/"><img src="/assets/channels/spellbound.webp" alt="" width="320" height="320" loading="lazy" style="view-transition-name:art-spellbound" /><span class="ai" title="Written and voiced with AI">AI</span><b>Spellbound</b><span>Fantasy and romance</span></a></li>
+        <li><a class="show-card" style="--c1:#8ff0c5;--c2:#14a38b" href="/shows/root-health/"><img src="/assets/channels/root-health.webp" alt="" width="320" height="320" loading="lazy" style="view-transition-name:art-root-health" /><span class="ai" title="Written and voiced with AI">AI</span><b>The Root Health</b><span>Health</span></a></li>
+        <li><a class="show-card" style="--c1:#ff8a7a;--c2:#d9363e" href="/shows/crime-files/"><img src="/assets/channels/crime-files.webp" alt="" width="320" height="320" loading="lazy" style="view-transition-name:art-crime-files" /><span class="ai" title="Written and voiced with AI">AI</span><b>The Crime Files</b><span>True crime</span></a></li>
+      </ul>
+      <!-- shows:end -->
+      <div class="shows-foot">
+        <p>Originals are written and voiced with AI and checked by people before they are published. Every episode carries an AI label.</p>
+        <a class="text-link" href="/shows/">See all ten shows <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
     </div>
   </section>
 
-  <section class="creator" id="creators">
+  <section class="section day" id="day" aria-labelledby="day-title">
     <div class="wrap">
-      <div>
-        <h2><span>Your fans, on the go</span></h2>
-        <p class="lede">You've built an audience that knows your face, your voice and what you make. AudioVibe gives your work a second home, built for the hours they can't watch a screen: the commute, the gym, the kitchen and the walk home.</p>
+      <div class="section-head">
+        <h2 class="title" id="day-title">Press play. Keep moving.</h2>
+        <p class="lede">AudioVibe plays through the parts of the day when your eyes are busy.</p>
+      </div>
+      <div class="rail moments" tabindex="0" role="region" aria-label="A day with AudioVibe">
+        <article class="moment"><img src="/assets/day/drive.webp" alt="" width="760" height="507" loading="lazy" /><div><time>07:40</time><h3>Driving in</h3><p>The world's news in under two minutes, from The Global Thread.</p></div></article>
+        <article class="moment"><img src="/assets/day/walk.webp" alt="" width="760" height="507" loading="lazy" /><div><time>12:30</time><h3>Walking the dog</h3><p>Autoscroll moves the feed on by itself. One tap at the door is the only tap.</p></div></article>
+        <article class="moment"><img src="/assets/day/underground.webp" alt="" width="760" height="507" loading="lazy" /><div><time>15:05</time><h3>Underground, no signal</h3><p>Downloads keep playing offline. Sort them into folders for the commute, the run and bedtime.</p></div></article>
+        <article class="moment"><img src="/assets/day/run.webp" alt="" width="760" height="507" loading="lazy" /><div><time>18:15</time><h3>On a run</h3><p>Skip back ten seconds from the lock screen or your headphones, without breaking stride.</p></div></article>
+        <article class="moment"><img src="/assets/day/cook.webp" alt="" width="760" height="507" loading="lazy" /><div><time>19:40</time><h3>Cooking</h3><p>A series moves to the next episode on its own and remembers exactly where you stopped.</p></div></article>
+        <article class="moment"><img src="/assets/day/sleep.webp" alt="" width="760" height="507" loading="lazy" /><div><time>23:10</time><h3>Lights out</h3><p>Set the sleep timer. It fades out and stops, so you don't have to reach for the phone.</p></div></article>
+      </div>
+      <p class="swipe-hint" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>Swipe through the day</p>
+    </div>
+  </section>
+
+  <section class="section" id="app" aria-labelledby="app-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Inside the app</span>
+        <h2 class="title" id="app-title" style="margin-top:10px">Built to be heard, not stared at</h2>
+        <p class="lede">Real screens from AudioVibe. Everything is designed so the phone can stay in your pocket.</p>
+      </div>
+      <div class="rail screens" tabindex="0" role="region" aria-label="Screens from the app">
+        <article class="screen"><figure><img src="/assets/shots/for-you.webp" alt="For You feed" width="600" height="1300" loading="lazy" /></figure><h3>A feed you listen to</h3><p>For You plays one thing after another and learns from what you actually finish.</p></article>
+        <article class="screen"><figure><img src="/assets/shots/now-playing.webp" alt="Now playing screen" width="600" height="1300" loading="lazy" /></figure><h3>Controls where your hands are</h3><p>Pause, skip and jump back ten seconds from the lock screen or your headphones.</p></article>
+        <article class="screen"><figure><img src="/assets/shots/series-detail.webp" alt="A series with its episodes" width="600" height="1300" loading="lazy" /></figure><h3>Series that keep going</h3><p>Follow a series and it moves on to the next episode by itself, then tells you when a new one lands.</p></article>
+        <article class="screen"><figure><img src="/assets/shots/discover-rails.webp" alt="Discover, browsing by category" width="600" height="1300" loading="lazy" /></figure><h3>Pick a lane</h3><p>Stories, news, comedy, science, tech, health and history. Browse by category.</p></article>
+        <article class="screen"><figure><img src="/assets/shots/sleep-timer.webp" alt="Sleep timer" width="600" height="1300" loading="lazy" /></figure><h3>Falls asleep with you</h3><p>Choose a time or the end of the episode. The audio fades out and stops on its own.</p></article>
+        <article class="screen"><figure><img src="/assets/shots/creator-profile.webp" alt="A creator's profile" width="600" height="1300" loading="lazy" /></figure><h3>Every voice has a home</h3><p>Follow a creator and their new work rises to the top of your feed.</p></article>
+      </div>
+      <p class="swipe-hint" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>Swipe for more screens</p>
+      <ul class="also" aria-label="Also in the app">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Downloads in folders</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3"/><path d="M18 3v4h-4M6 21v-4h4"/></svg>Autoscroll</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>Voice notes in messages</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h12M4 12h12M4 18h8"/><path d="M17 15l4 3-4 3z"/></svg>Playlists you can copy</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="creators" aria-labelledby="creators-title" style="padding-top:0">
+    <div class="wrap">
+      <div class="creator-box">
+        <div>
+          <span class="eyebrow">For creators</span>
+          <h2 class="title" id="creators-title" style="margin-top:10px">Your fans, on the go</h2>
+          <p class="lede">You've built an audience that knows your face and your voice. AudioVibe gives your work a second home for the hours they can't watch a screen: the commute, the gym, the kitchen and the walk home.</p>
+          <button type="button" class="btn" id="open-apply">Apply to be a creator</button>
+          <p class="fine">Creator accounts open with an invite code. Tell us where your audience is today and we'll be in touch, or email <a href="mailto:generalinquiries@audiovibe.co">generalinquiries@audiovibe.co</a>.</p>
+        </div>
         <ul class="perks">
-          <li><span class="pi"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
-            <div><h3>Win the hours a screen can't</h3><p>Your fans spend hours every day commuting, working, training and cooking. Give them an audio version of what you make, and you're part of those hours too.</p></div></li>
-          <li><span class="pi"><svg viewBox="0 0 24 24"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg></span>
+          <li><span class="pi"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+            <div><h3>Win the hours a screen can't</h3><p>Your fans spend hours every day commuting, working, training and cooking. An audio version of what you make puts you in those hours too.</p></div></li>
+          <li><span class="pi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg></span>
             <div><h3>Bring them over with one link</h3><p>Share your profile wherever you already post. It shows a preview card and opens straight in the app.</p></div></li>
-          <li><span class="pi"><svg viewBox="0 0 24 24"><path d="M4 6h12M4 12h12M4 18h8"/><path d="M17 15l4 3-4 3z"/></svg></span>
+          <li><span class="pi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h12M4 12h12M4 18h8"/><path d="M17 15l4 3-4 3z"/></svg></span>
             <div><h3>Series that bring them back</h3><p>Group episodes into a series. Followers move on to the next one by themselves and hear the moment a new one lands.</p></div></li>
         </ul>
-        <div class="actions">
-          <button type="button" class="pill" id="open-apply">Apply to be a creator</button>
-        </div>
-        <p class="fine">Creator accounts open with an invite code. Tell us where your audience is today and we'll be in touch.</p>
-      </div>
-      <div class="dial-wrap">
-        <svg class="dial" id="dial" viewBox="-70 -20 580 480" role="img" aria-label="An example weekday on a 24-hour clock, with sleep from 23:00 to 07:00 at the top. Watching video, a fan has about 1 hour 45 minutes of screen time. Add listening while commuting, working, at the gym, cooking and winding down, and you can reach them for about 11 hours.">
-          <defs><linearGradient id="dg" gradientUnits="userSpaceOnUse" x1="60" y1="60" x2="380" y2="380"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#1f74ec"/></linearGradient></defs>
-          <g id="dial-g"></g>
-          <g class="hand"><line x1="220" y1="220" x2="220" y2="100"/><circle cx="220" cy="100" r="4"/></g>
-          <text class="ctr" x="220" y="186" text-anchor="middle">Time you can reach them</text>
-          <text class="num" id="dial-num" x="220" y="232" text-anchor="middle">1h 45m</text>
-          <text class="ctr" id="dial-sub" x="220" y="256" text-anchor="middle">with video only</text>
-        </svg>
-        <div class="modes" role="group" aria-label="Compare">
-          <button type="button" data-mode="screen" aria-pressed="true">Video only</button>
-          <button type="button" data-mode="ear" aria-pressed="false">With AudioVibe</button>
-        </div>
-        <ul class="legend">
-          <li class="screen"><i></i>Screen time</li>
-          <li class="ear"><i></i>Listening time</li>
-          <li class="busy"><i></i>Busy</li>
-          <li class="sleep"><i></i>Sleep</li>
-        </ul>
-        <p class="dial-note">An example weekday.</p>
       </div>
     </div>
   </section>
 
-  <section class="tour" id="tour">
-    <div class="wrap">
-      <div class="tour-steps">
-        <div class="tour-intro">
-          <h2>Built to be heard, not stared at</h2>
-          <p class="lede">These are real screens from the app. Keep scrolling to move through them.</p>
-        </div>
-        <div class="step" data-shot="for-you"><h3>A feed you listen to</h3><p>For You plays one thing after another and learns from what you actually finish. Put the phone in your pocket and it keeps going.</p></div>
-        <div class="step" data-shot="now-playing"><h3>Controls where your hands are</h3><p>Pause, skip and jump back ten seconds from the lock screen, the notification shade or your headphones.</p></div>
-        <div class="step" data-shot="series-detail"><h3>Series that keep going</h3><p>Follow a series and it moves on to the next episode by itself, then tells you when a new one lands.</p></div>
-        <div class="step" data-shot="discover-rails"><h3>Pick a lane</h3><p>Stories, news, comedy, science, tech, health and history. Browse by category instead of taking whatever comes next.</p></div>
-        <div class="step" data-shot="sleep-timer"><h3>Falls asleep with you</h3><p>Choose a time or the end of the episode. The audio fades out and stops on its own.</p></div>
-        <div class="step" data-shot="creator-profile">
-          <h3>Every voice has a home</h3>
-          <p>Follow a creator and their new work rises to the top of your feed instead of getting buried.</p>
-          <ul class="also">
-            <li>Voice notes and shared audio in messages</li>
-            <li>Downloads in folders, for listening offline</li>
-            <li>Playlists you can copy from friends</li>
-          </ul>
-        </div>
+  <section class="section faq" id="faq" aria-labelledby="faq-title" style="padding-top:0">
+    <div class="wrap faq-grid">
+      <div class="section-head">
+        <h2 class="title" id="faq-title">Questions, answered</h2>
+        <p class="lede">Anything else? Visit <a href="/support.html">support</a> or email <a href="mailto:generalinquiries@audiovibe.co">generalinquiries@audiovibe.co</a>.</p>
       </div>
-      <div class="stage" aria-hidden="true">
-        <div class="tilt">
-          <div class="phone" id="phone">
-            <div class="face front"><img id="shot" src="assets/shots/for-you.webp" alt="" width="720" height="1560" /></div>
-            <div class="face back"><img class="icon-tile" src="assets/av-icon.png" alt="" /></div>
-            <div class="edge l"></div><div class="edge r"></div>
-          </div>
-          <div class="float a" id="float-a"><span class="fi"></span><div><b></b><span></span></div></div>
-          <div class="float b" id="float-b"><span class="fi"></span><div><b></b><span></span></div></div>
-        </div>
+      <div>
+        <details><summary>What is AudioVibe?</summary><p>AudioVibe is a free app for short audio stories and shows, built for the times you cannot look at a screen: driving, walking, running, cooking and falling asleep. Press play and the feed keeps going, one story after another.</p></details>
+        <details><summary>Is AudioVibe a podcast app?</summary><p>Not quite. Podcast apps play long episodes from RSS feeds. AudioVibe is a feed of short audio stories and series made for the app, with following, likes, comments and sharing, so you discover new shows the way you would on a social feed.</p></details>
+        <details><summary>Is AudioVibe free?</summary><p>Yes. AudioVibe is free to download on Android and iPhone, and free to listen to.</p></details>
+        <details><summary>What can I listen to?</summary><p>True crime, unexplained mysteries, history, myths and legends, geopolitics, business stories, science, psychology, everyday health and fantasy drama, from creators and from our own AudioVibe Originals.</p></details>
+        <details><summary>What are AudioVibe Originals?</summary><p>Ten shows made in our own studio. They are written and voiced with AI and checked by people before they are published, and every episode carries an AI label in the app.</p></details>
+        <details><summary>Can I listen offline?</summary><p>Yes. Download episodes into folders and play them with no signal. There is also a sleep timer that stops playback on its own.</p></details>
+        <details><summary>Can I publish my own audio?</summary><p>Yes. Creators can post short audio and series, and creators from other platforms can apply for an invite code from the creators section of this page.</p></details>
       </div>
     </div>
   </section>
 
-  <section class="originals" id="originals">
+  <section class="section" id="download" aria-labelledby="download-title" style="padding-top:0">
     <div class="wrap">
-      <h2>AudioVibe Originals</h2>
-      <p class="lede">Ten shows made in our own studio. The hosts are AI voices, so every Original carries an AI label. Drag the ring to look around.</p>
-    </div>
-    <div class="ring-stage" id="ring-stage">
-      <div class="ring" id="ring"></div>
-    </div>
-    <div class="chan-info" aria-live="polite">
-      <h3 id="chan-name"></h3>
-      <p id="chan-about"></p>
-      <a id="chan-link" href="shows/">About the show</a>
-    </div>
-    <p class="ring-hint">Use the left and right arrow keys when the ring is focused.</p>
-    <a class="more-shows" href="shows/">See all ten shows</a>
-  </section>
-
-  <section class="faq" id="faq">
-    <div class="wrap">
-      <h2>Questions, answered</h2>
-      <details><summary>What is AudioVibe?</summary><p>AudioVibe is a free app for short audio stories and shows, built for the times you cannot look at a screen: driving, walking, running, cooking and falling asleep. Press play and the feed keeps going, one story after another.</p></details>
-      <details><summary>Is AudioVibe a podcast app?</summary><p>Not quite. Podcast apps play long episodes from RSS feeds. AudioVibe is a feed of short audio stories and series made for the app, with following, likes, comments and sharing, so you discover new shows the way you would on a social feed.</p></details>
-      <details><summary>Is AudioVibe free?</summary><p>Yes. AudioVibe is free to download on Android and iPhone, and free to listen to.</p></details>
-      <details><summary>What can I listen to?</summary><p>True crime, unexplained mysteries, history, myths and legends, geopolitics, business stories, science, psychology, everyday health and fantasy drama, from creators and from our own AudioVibe Originals.</p></details>
-      <details><summary>What are AudioVibe Originals?</summary><p>Ten shows made in our own studio. They are written and voiced with AI and checked by people before they are published, and every episode carries an AI label in the app.</p></details>
-      <details><summary>Can I listen offline?</summary><p>Yes. Download episodes into folders and play them with no signal. There is also a sleep timer that stops playback on its own.</p></details>
-      <details><summary>Can I publish my own audio?</summary><p>Yes. Creators can post short audio and series, and creators from other platforms can apply for an invite code from the creators section of this page.</p></details>
-    </div>
-  </section>
-
-  <section class="download" id="download">
-    <div class="wrap">
-      <div class="beacon" aria-hidden="true"><span></span><span></span><span></span><img class="icon-tile" src="assets/av-icon.png" alt="" /></div>
-      <h2><span>Put the phone away.</span> <span class="grad">Keep listening.</span></h2>
-      <div class="actions">
-        <a class="pill" data-store="play" href="https://play.google.com/store/apps/details?id=co.audiovibe&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dsite%26utm_campaign%3Ddownload" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M5 3.5v17l15-8.5z"/></svg>
-          Get it on Google Play
-        </a>
-        <a class="pill" data-store="ios" href="https://apps.apple.com/app/id6773122040" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6c1.2-2.2 3-3.4 5-3.3.2 2-.6 3.7-1.9 4.9"/><path d="M18.7 16.5c-.7 1.7-1.6 3.3-2.9 4.4-.9.8-2 .9-3 .4-1-.5-2.1-.5-3.1 0-1 .5-2.1.4-3-.4C4.4 18.7 3 15.3 3 12.4 3 9.2 5.1 7.4 7.4 7.4c1.1 0 2 .4 2.8.7.6.2 1 .2 1.6 0 .8-.3 1.8-.7 3-.7 1.7 0 3.2.8 4.1 2.1-2 1.3-2.4 4.2-.2 5.7z"/></svg>
-              Download on the App Store
-            </a>
+      <div class="cta">
+        <img class="icon" src="/assets/av-icon.png" alt="" width="72" height="72" loading="lazy" />
+        <h2 id="download-title">Put the phone away. <span class="grad">Keep listening.</span></h2>
+        <p>Free to download. Free to listen. On Android and iPhone.</p>
+        <div class="badges">
+          <a class="badge" data-store="play" href="https://play.google.com/store/apps/details?id=co.audiovibe&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dsite%26utm_campaign%3Ddownload" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.5v17l15-8.5z"/><path d="M5 3.5l10 11M5 20.5l10-11"/></svg>
+            <span><small>GET IT ON</small><b>Google Play</b></span>
+          </a>
+          <a class="badge" data-store="ios" href="https://apps.apple.com/app/id6773122040" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6c1.2-2.2 3-3.4 5-3.3.2 2-.6 3.7-1.9 4.9"/><path d="M18.7 16.5c-.7 1.7-1.6 3.3-2.9 4.4-.9.8-2 .9-3 .4-1-.5-2.1-.5-3.1 0-1 .5-2.1.4-3-.4C4.4 18.7 3 15.3 3 12.4 3 9.2 5.1 7.4 7.4 7.4c1.1 0 2 .4 2.8.7.6.2 1 .2 1.6 0 .8-.3 1.8-.7 3-.7 1.7 0 3.2.8 4.1 2.1-2 1.3-2.4 4.2-.2 5.7z"/></svg>
+            <span><small>Download on the</small><b>App Store</b></span>
+          </a>
+        </div>
       </div>
-      <p class="lede">Free to download. Free to listen.</p>
     </div>
   </section>
 </main>
 
-<footer>
+<!-- footer:start (filled in by scripts/build-shows.mjs) -->
+<footer class="foot">
   <div class="wrap">
-    <small>&copy; 2026 Alpha Tech Labs Ltd. Registered in England and Wales.</small>
-    <div class="foot-links">
-      <a href="shows/">Shows</a>
-      <a href="support.html">Support</a>
-      <a href="privacy.html">Privacy</a>
-      <a href="terms.html">Terms</a>
-      <a href="delete-account.html">Delete account</a>
-      <a href="mailto:generalinquiries@audiovibe.co">Contact</a>
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="/" aria-label="AudioVibe home"><img src="/assets/av-icon.png" alt="" width="32" height="32" loading="lazy" /><span>Audio<span class="grad">Vibe</span></span></a>
+        <p>A feed you listen to, for the hours you can't look at a screen.</p>
+      </div>
+      <div>
+        <h3>Listen</h3>
+        <ul>
+          <li><a href="https://play.google.com/store/apps/details?id=co.audiovibe&referrer=utm_source%3Dwebsite%26utm_medium%3Dshow%26utm_campaign%3Dfooter" data-store="play" target="_blank" rel="noopener">Android app</a></li>
+          <li><a href="https://apps.apple.com/app/id6773122040" data-store="ios" target="_blank" rel="noopener">iPhone app</a></li>
+          <li><a href="/shows/">Shows</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Help</h3>
+        <ul>
+          <li><a href="/support.html">Support</a></li>
+          <li><a href="/#creators">For creators</a></li>
+          <li><a href="mailto:generalinquiries@audiovibe.co">Contact us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Legal</h3>
+        <ul>
+          <li><a href="/privacy.html">Privacy</a></li>
+          <li><a href="/terms.html">Terms</a></li>
+          <li><a href="/delete-account.html">Delete account</a></li>
+        </ul>
+      </div>
     </div>
+    <small>&copy; 2026 Alpha Tech Labs Ltd. Registered in England and Wales.</small>
   </div>
 </footer>
+<!-- footer:end -->
+
+<div class="getbar" id="getbar">
+  <img src="/assets/av-icon.png" alt="" width="40" height="40" loading="lazy" />
+  <div><b>AudioVibe</b><span>Free short audio stories</span></div>
+  <a class="btn small" id="getbar-link" data-store="play" href="https://play.google.com/store/apps/details?id=co.audiovibe&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dsite%26utm_campaign%3Dbar" target="_blank" rel="noopener">Get the app</a>
+</div>
 
 <div class="dock" id="dock" aria-label="Now playing">
-  <img data-np="cover" alt="" width="48" height="48" />
+  <img data-np="cover" src="/assets/shorts/microwave.webp" alt="" width="44" height="44" />
   <div style="min-width:0">
-    <div class="np-title" data-np="title"></div>
-    <div class="np-chan"><span data-np="chan"></span><span class="ai">AI</span></div>
+    <div class="np-title" data-np="title">The Microwave Oven: The Melted Chocolate Bar</div>
+    <div class="np-chan"><span data-np="chan">Eureka Tales</span><span class="ai">AI</span></div>
   </div>
-  <div class="bars" id="bars" aria-hidden="true"></div>
   <div class="np-btns">
-    <button class="icon-btn" data-np="toggle" aria-label="Play">
+    <button class="icon-btn" type="button" data-np="toggle" aria-label="Play">
       <svg class="ico-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M7 4.5v15l12-7.5z"/></svg>
       <svg class="ico-pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M8 5v14M16 5v14"/></svg>
     </button>
-    <button class="icon-btn" data-np="next" aria-label="Next short">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l10 7-10 7zM19 5v14"/></svg>
-    </button>
-    <button class="icon-btn" id="dock-close" aria-label="Stop and close">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
-    </button>
+    <button class="icon-btn" type="button" data-np="next" aria-label="Next short"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l10 7-10 7zM19 5v14"/></svg></button>
+    <button class="icon-btn" type="button" id="dock-close" aria-label="Stop and close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
   </div>
 </div>
 
@@ -734,7 +491,7 @@
     <input id="ap-phone" name="phone" type="tel" autocomplete="tel" maxlength="30" placeholder="+44 7700 900000" />
     <input class="hp" name="company" tabindex="-1" autocomplete="off" aria-hidden="true" />
     <p class="err" id="ap-err" role="alert"></p>
-    <button type="submit" class="pill send" id="ap-send">Apply</button>
+    <button type="submit" class="btn send" id="ap-send">Apply</button>
   </form>
   <div class="done" id="apply-done" hidden>
     <div class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
@@ -742,27 +499,11 @@
     <p>We read every one. If you're in this round, we'll email your invite code to <strong id="ap-done-email"></strong>.</p>
     <span class="ref" id="ap-ref"></span>
     <p>Keep this reference in case you need to contact us.</p>
-    <button type="button" class="pill ghost" data-close>Done</button>
+    <button type="button" class="btn ghost" data-close>Done</button>
   </div>
 </dialog>
 
-<audio id="sample" preload="metadata"></audio>
-
-<script>
-  // ?src=ig_bio on any audiovibe.co link becomes the Play utm_source, so
-  // installs show up per channel in Play Console (Audio-Vibe/docs/GROWTH_PLAN.md).
-  (function () {
-    var src = new URLSearchParams(location.search).get('src');
-    if (!src || !/^[a-z0-9_-]{1,30}$/i.test(src)) return;
-    document.querySelectorAll('a[data-store="play"]').forEach(function (a) {
-      a.href = a.href.replace('utm_source%3Dwebsite', 'utm_source%3D' + src.toLowerCase());
-    });
-  })();
-</script>
-<script type="importmap">{ "imports": {
-  "three": "https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.min.js",
-  "lenis": "https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.mjs"
-} }</script>
-<script type="module" src="assets/site.js"></script>
+<audio id="sample" preload="none"></audio>
+<script type="module" src="/assets/site.js"></script>
 </body>
 </html>
